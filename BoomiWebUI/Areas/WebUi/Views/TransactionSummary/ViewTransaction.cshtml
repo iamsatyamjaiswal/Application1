@@ -1,0 +1,119 @@
+﻿
+@{
+    ViewBag.Title = "ViewTransaction";
+    Layout = "~/Areas/WebUi/Views/Shared/_Layout.cshtml";
+}
+<style>
+
+
+    table td, table th {
+        padding: 0.5em 1.5em 0.5em 0 !important;
+    }
+
+    .general-card .form-group {
+        padding-left: 75px !important;
+    }
+</style>
+
+<div>
+    <!--start page content -->
+    <div class="page-content-scope">
+        <div class="new-user-container-body">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="box-body input-label-align">
+
+
+
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12 col-sm-12 ">
+                                <div class="card general-card ">
+                                    <h4 class="card-title">
+                                        <span>Interface Statistics</span>
+                                    </h4>
+
+                                    <div class="card-body">
+                                        <div class="row">
+                                            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+                                                <div class="form-group">
+                                                    <label for="select-company" class="control-label">From Date</label>
+                                                    <input type="date" class="form-control" value="" placeholder="yyyy-MM-dd" name="fromDate" id="fromDate" min="1900-01-01" max="9999-12-31">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+                                                <div class="form-group">
+                                                    <label for="select-company" class="control-label">To Date</label>
+                                                    <input type="date" class="form-control" value="" placeholder="yyyy-MM-dd" name="endDate" id="endDate" min="1900-01-01" max="9999-12-31">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-3">
+                                                <button id="btnView" class="btn btn-primary" type="button">View</button>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-lg-8 col-md-8 col-sm-8">
+                                                <table class="text-uppercase">
+                                                    <tbody id="tblBODY">
+                                                        <tr>
+                                                            <td>Number Of Interfaces Ran:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Number Of Interfaces Failed:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Number type of Transaction:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Success Count</td>
+                                                            <td>0</td>
+                                                            <td>0.00%</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Warn Count</td>
+                                                            <td>0</td>
+                                                            <td>0.00%</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Alter Count</td>
+                                                            <td>0</td>
+                                                            <td>0.00%</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>Reprocess Count</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                                <div>
+                                                    <button id="btnView" class="btn btn-primary" type="button" style="margin-right:20px" onclick="location.href='@Url.Action("TransactionDetails","TransactionSummary",new {info=1 })'">View Log/Warn Info</button>
+                                                    <button id="btnView" class="btn btn-primary" type="button" style="margin-right:20px" onclick="location.href='@Url.Action("TransactionDetails","TransactionSummary",new {info=2 })'">View Alert Info</button>
+                                                    <button id="btnView" class="btn btn-primary" type="button" style="margin-right: 20px" onclick="location.href='@Url.Action("TransactionDetails","TransactionSummary",new {info=3 })'">View Reprocess Info</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="overlay-wrap" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background: rgba(0,0,0,0.8);z-index:99;display:none;" id="dvOverlay">
+        <span style="position:fixed;top:0;right:0;bottom:0;left:0;margin:auto auto;width:150px;height:42px;color:#fff;text-align:center;font-size:14px">Please Wait...</span>
+    </div>
+    <!--end page content -->
+    @* Loader Div *@
+    @*<div class="row">
+
+
+
+
+        </div>*@
+</div>
+
+<script src="~/Scripts/UserScript/TransactionSummary.js"></script>

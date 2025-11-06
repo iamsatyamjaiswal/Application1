@@ -1,0 +1,284 @@
+﻿
+@{
+
+}
+@*<style>
+        .resizebox .col-md-3 {
+            max-width: calc(100% / 5);
+        }
+        .resizebox .col-md-3 .color-box {
+            max-height: 100px;
+        }
+    </style>*@
+<!-- Content Wrapper -->
+<section class="content-wrapper" style="margin-left:-60px; padding-left:0px;">
+    <input type="hidden" id="hdnUserCDSID" value="@Session["CDSID"]" />
+    <input type="hidden" id="hdnRole" value="@Session["role_id"]" />
+    <section class="content-header" style="padding-left:60px;">
+        <div class="box box-default">
+            <!--Breadcrumb
+            <ol class="breadcrumb">
+              <li class="breadcrumb-status">You are here
+                <span class="active">Investment Details</span></li>
+            </ol>
+            <!--Ends Breadcrumb -->
+        </div>
+    </section>
+    <section class="content-wrapper header-banner-2">
+        <div class="col-xs-12 row">
+            <div class="col-xs-12 col-md-12 header-content">
+                <div>
+                    <i class="smg-logo">
+                        <svg height="48" viewBox="0 0 89 20" width="123" xmlns="http://www.w3.org/2000/svg"><title>Samvardhana Motherson</title><path d="M85.535 1.38a2.464 2.464 0 0 0-1.478 2.231v16.107h3.45c.817 0 1.479-.662 1.479-1.479V0zm-6.408 4.93a2.466 2.466 0 0 0-1.479 2.23v11.178h3.45a1.48 1.48 0 0 0 1.48-1.479V4.93zm-6.409 4.93a2.465 2.465 0 0 0-1.478 2.23v6.248h3.45c.817 0 1.479-.662 1.479-1.479V9.86zM.784 12.97h2.27v1.014c.356-.634 1.054-1.192 2.082-1.192.875 0 1.484.38 1.801 1.103.571-.774 1.358-1.103 2.195-1.103 1.256 0 2.17.811 2.17 2.475v4.338H9.031v-3.959c0-.671-.33-1.001-.85-1.001-.61 0-1.015.393-1.015 1.116v3.844H4.92v-3.959c0-.671-.33-1.001-.85-1.001-.609 0-1.015.393-1.015 1.116v3.844H.784zm16.241 3.362v-.101c0-1.117-.443-1.739-1.306-1.739-.85 0-1.32.597-1.32 1.713v.101c0 1.143.444 1.765 1.32 1.765.85 0 1.306-.636 1.306-1.74m-4.948.039v-.101c0-2.132 1.587-3.477 3.642-3.477 2.043 0 3.616 1.306 3.616 3.413v.101c0 2.158-1.586 3.452-3.629 3.452-2.042 0-3.629-1.243-3.629-3.388m8.26 1.104v-2.956h-.799V12.97h.8v-.467l2.271-.916v1.383h1.307v1.548h-1.307v2.74c0 .483.24.699.672.699.254 0 .444-.038.647-.114v1.724a4.73 4.73 0 0 1-1.256.19c-1.497 0-2.335-.723-2.335-2.283m4.51-6.757l2.27-.926v4.244c.356-.685 1.08-1.243 2.184-1.243 1.28 0 2.17.799 2.17 2.5v4.313h-2.272v-3.857c0-.748-.292-1.116-.952-1.116-.672 0-1.13.406-1.13 1.256v3.717h-2.27zm12.143 4.816c-.039-.8-.432-1.244-1.168-1.244-.685 0-1.154.444-1.269 1.244zm-4.759.837v-.101c0-2.132 1.586-3.477 3.59-3.477 1.815 0 3.377 1.04 3.377 3.426v.596h-4.67c.064.875.571 1.384 1.383 1.384.749 0 1.066-.343 1.155-.788h2.132c-.204 1.498-1.359 2.348-3.363 2.348-2.081 0-3.604-1.218-3.604-3.388zm7.833-3.4h2.271v1.319c.419-.99 1.116-1.422 2.144-1.407V15c-1.383-.038-2.144.393-2.144 1.458v3.147h-2.271zm4.772 4.53h2.093c.077.482.292.748.94.748.558 0 .811-.216.811-.545 0-.318-.317-.47-1.23-.597-1.776-.228-2.526-.749-2.526-2.131 0-1.473 1.308-2.183 2.843-2.183 1.637 0 2.778.558 2.931 2.145h-2.056c-.089-.445-.33-.66-.85-.66-.495 0-.749.215-.749.52 0 .317.305.444 1.117.545 1.84.229 2.728.71 2.728 2.132 0 1.573-1.167 2.284-3.007 2.284-1.89 0-2.995-.788-3.045-2.259m11.413-1.167v-.101c0-1.117-.444-1.739-1.307-1.739-.85 0-1.319.597-1.319 1.713v.101c0 1.143.444 1.765 1.32 1.765.85 0 1.306-.636 1.306-1.74m-4.949.039v-.101c0-2.132 1.586-3.477 3.642-3.477 2.043 0 3.616 1.306 3.616 3.413v.101c0 2.158-1.586 3.452-3.629 3.452S51.3 18.515 51.3 16.37m8.066-3.4h2.272v1.065c.355-.685 1.078-1.243 2.182-1.243 1.282 0 2.17.799 2.17 2.5v4.313h-2.27v-3.857c0-.748-.292-1.116-.952-1.116-.672 0-1.13.406-1.13 1.256v3.717h-2.27z" fill="#DA2020" fill-rule="evenodd"></path></svg>
+                    </i>
+                </div>
+                <div>
+                    <h1 class="heading">Boomi WebUI</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="content-wrapper-slide">
+        <!--search results-->
+        <div class="search-results create-requisition">
+            <!-- Main content -->
+            <section class="content">
+                <div class="row color-box-wrap">
+                    <div class="col-xs-12 col-md-3" id="dvReprocessUtility"  style="display:none">
+                        <div class="col-xs-12 col-md-11" style="position: relative">
+                            <a href="~/WebUi/Reprocess/Index" class="color-box color-box-1">
+                                <h4>Reprocess Utility</h4>
+                                <p>
+                                    Reprocess/Ignore payloads using WebUI
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+										        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+								        </svg>
+                                    </i>
+                                </span>
+                            </a>
+
+                        </div>
+                    </div><!--end color box-->
+                    <div class="col-xs-12 col-md-3" id="dvDownloadPayload" style="display:none">
+                        <div class="col-xs-12 col-md-11" style="position: relative">
+                            <a href="~/WebUi/DownloadPayload/Index" class="color-box color-box-2">
+                                <h4>Download Payload</h4>
+                                <p>
+                                    Download the Request-Response Payload
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+										        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+								        </svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xs-12 col-md-3" id="dvInterfaceStatus" style="display:none">
+                        <div class="col-xs-12 col-md-11">
+                            <a href="~/WebUi/ApplicationStatus/Index" class="color-box color-box-3">
+                                @*<a href="~/WebUi/TransactionSummary/ViewTransaction" class="color-box color-box-3">*@
+
+                                <h4>Application Status</h4>
+                                <p>
+                                    Display Interface run information
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+										c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+								</svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-xs-12 col-md-3" id="dvFileUpload" style="display:none">
+                        <div class="col-xs-12 col-md-11">
+                            <a href="~/WebUi/WebUploadFile/FileUpload" class="color-box color-box-4">
+                                <h4>File Upload</h4>
+                                <p>
+                                    This  is used to Reprocess/ignore the multiple identifier
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+                                        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+                                </svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <!--end color box-->
+                </div><!--end color box wrap-->
+                <div class="row color-box-wrap">
+                    <div class="col-xs-12 col-md-3" id="dvMESReportingAccess" style="display:none">
+                        <div class="col-xs-12 col-md-11">
+                            <a href="~/WebUi/MESReportingAccess/Index" class="color-box color-box-1">
+                                <h4>MES Reporting Access</h4>
+                                <p>
+                                    This is used to provide Inrerfsce access for MES Reporting
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+                                        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+                                </svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-xs-12 col-md-3" id="dvMESReporting" style="display:none">
+                        <div class="col-xs-12 col-md-11">
+                            <a href="~/WebUi/MESReporting/Index" class="color-box color-box-4">
+                                <h4>MES Reporting</h4>
+                                <p>
+                                    This is used to Download excel report for identifier
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+                                        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+                                </svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-xs-12 col-md-3" id="dvAdminMaster" style="display:none">
+                        <div class="col-xs-12 col-md-11">
+                            <a href="~/WebUi/AdminRoleMaster/Index" class="color-box color-box-2">
+                                <h4>Admin Master</h4>
+                                <p>
+                                    This is used to Add user and Provide the Role
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+                                        <path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+                                        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+
+                                </svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-xs-12 col-md-3" id="dvTrialNo" style="display:none">
+                        <div class="col-xs-12 col-md-11">
+                            <a href="~/WebUi/TrailNo/Index" class="color-box color-box-3">
+                                <h4>Trial no check</h4>
+                                <p>
+                                    This is used to check Trial No from Database
+                                </p>
+                                <span class="icon-wrpa">
+                                    <i class="icon-object">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 123.964 123.964" style="enable-background:new 0 0 123.964 123.964;" xml:space="preserve">
+<path d="M121.7,57.681L83,26.881c-4-3.1-10-0.3-10,4.8v10.3c0,3.3-2.2,6.2-5.5,6.2H6c-3.3,0-6,2.4-6,5.8v16.2c0,3.2,2.7,6,6,6h61.5
+                                        c3.3,0,5.5,2.601,5.5,5.9v10.3c0,5,6,7.8,9.9,4.7l38.6-30C124.7,64.781,124.8,60.081,121.7,57.681z" />
+ 
+ 
+                                </svg>
+                                    </i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xs-12 col-md-6"></div>
+                </div>
+
+            </section>
+            <!--end body-->
+        </div>
+        <!-- Ends Main content -->
+    </section>
+    <!--end search results-->
+</section>
+
+<script>
+    $(document).ready(function () {
+        //Remove the search cds keys
+
+
+        var hdnRoleId = $("#hdnRole").val();
+
+      
+        /*--WebUI Administrators--*/
+
+        if (hdnRoleId == 1) {
+            $("#dvReprocessUtility").show();
+            $("#dvDownloadPayload").show();
+            $("#dvInterfaceStatus").show();
+            $("#dvFileUpload").show();
+            $("#dvMESReporting").show();
+            $("#dvAdminMaster").show();
+            $("#dvMESReportingAccess").show();
+        }
+        else if (hdnRoleId == 2) {
+            $("#dvMESReporting").show();
+
+        }
+        else if (hdnRoleId == 3) {
+            $("#dvReprocessUtility").show();
+            $("#dvDownloadPayload").show();
+            $("#dvInterfaceStatus").show();
+            $("#dvFileUpload").show();
+            $("#dvMESReporting").show();
+
+        }
+        else if (hdnRoleId == 4) {
+            $("#dvReprocessUtility").show();
+            $("#dvDownloadPayload").show();
+            $("#dvInterfaceStatus").show();
+            $("#dvFileUpload").show();
+            $("#dvMESReporting").show();
+
+        }
+        else {
+            alert("You are not authorized to access this application")
+            window.location.href = "/Default/LogOut";
+         
+        //    document.cookie = "WSL" + '=; Path=/; Expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+           // var apiUrl = '@System.Configuration.ConfigurationManager.AppSettings["LoginURL"]';
+           // window.location.assign(apiUrl)
+        }
+
+    });
+</script>

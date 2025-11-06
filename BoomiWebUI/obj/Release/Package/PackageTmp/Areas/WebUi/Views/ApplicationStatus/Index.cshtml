@@ -1,0 +1,160 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Areas/WebUi/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+
+
+    table td, table th {
+        padding: 0.5em 1.5em 0.5em 0 !important;
+    }
+
+    .general-card .form-group {
+        padding-left: 75px !important;
+    }
+</style>
+
+<div>
+    <!--start page content -->
+    <div class="page-content-scope">
+        <div class="new-user-container-body">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="box-body input-label-align">
+
+                        <h4 class="card-title">
+                            <span>JCAPS APPLICATION STATUS</span>
+                        </h4>
+
+
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12 col-sm-12 ">
+                                <div class="card general-card ">
+                                    <h4 class="card-title">
+                                        <span>SERVER LEVEL INFO</span>
+                                    </h4>
+                                    <div class="card-body">
+                                        <div class="row">
+                                            <div class="col-lg-8 col-md-8 col-sm-8">
+                                                <table class="text-uppercase">
+                                                    <tbody id="tblBODYTEMP">
+                                                        <tr>
+                                                            <td>APPLICATION STATUS:</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>DISK SPACE STATUS:</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>TOTAL:</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>USED</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>AVAILABLE</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>CPU UTILIZATION</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>TABLE SPACE</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12 col-sm-12 ">
+                                <div class="card general-card ">
+                                    <h4 class="card-title">
+                                        <span>INTERFACE STATUS</span>
+                                    </h4>
+
+                                    <div class="card-body">
+                                        <div class="row">
+                                            <div class="col-lg-8 col-md-8 col-sm-8">
+                                                <table class="text-uppercase">
+                                                    <tbody id="tblBODY">
+                                                        <tr>
+                                                            <td>TOTAL NO. OF INTERFACES RUNNING:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>NO. OF INTERFACES SCHEDULED TO RUN TODAY:</td>
+                                                            <td>TBD</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>INTERFACE STATISTICS:</td>
+                                                            <td>TODAY DATE</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>NO. OF INTERFACES RAN SO FAR:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>NO. OF INTERFACES FAILED:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>NO. OF TRANSACTION:</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>SUCCESS COUNT</td>
+                                                            <td>0</td>
+                                                            <td>0.00%</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>WARN COUNT</td>
+                                                            <td>0</td>
+                                                            <td>0.00%</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>ALTER COUNT</td>
+                                                            <td>0</td>
+                                                            <td>0.00%</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>REPROCESS COUNT</td>
+                                                            <td>0</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                                <div>
+                                                    <button id="btnView" class="btn btn-primary" type="button" onclick='location.href = "@Url.Action("ViewTransaction", "TransactionSummary")";' style="margin-right:20px">View Details</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="overlay-wrap" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background: rgba(0,0,0,0.8);z-index:99;display:none;" id="dvOverlay">
+        <span style="position:fixed;top:0;right:0;bottom:0;left:0;margin:auto auto;width:150px;height:42px;color:#fff;text-align:center;font-size:14px">Please Wait...</span>
+    </div>
+    <!--end page content -->
+
+</div>
+
+<script src="~/Scripts/jquery-3.3.1.min.js"></script>
+
+<script src="~/Scripts/UserScript/ApplicationStatus.js"></script>

@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!--Different Browser icon for All Devices -->
+    <link href="favicon.ico?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" rel="icon" type="image/x-icon">
+    <!--IE Browser icon for All Devices -->
+    <link href="favicon.ico?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" rel="shortcut icon" type="image/x-icon">
+    <link href="favicon.ico?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" rel="shortcut icon" type="image/ico">
+    <!--Icon for Devices -->
+    <link href="favicon.ico?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" rel="apple-touch-icon">
+    <!--Icon for Devices -->
+    <link href="favicon.ico?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" rel="apple-touch-icon-precomposed">
+    <!--CSS -->
+    <link href="~/stylesheets/bootstrap.min.css?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" media="screen, projection" rel="stylesheet" type="text/css">
+    <link href="~/stylesheets/AdminLTE.css?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" media="screen, projection" rel="stylesheet" type="text/css">
+    <link href="~/stylesheets/skin/_all-skins.min.css?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" media="screen, projection" rel="stylesheet" type="text/css">
+    <link href="~/stylesheets/screen.css?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" media="screen, projection" rel="stylesheet" type="text/css">
+    <link href="~/stylesheets/font-awesome.min.css?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" media="screen, projection" rel="stylesheet" type="text/css">
+    <link href="~/stylesheets/bootstrap-toggle.min.css?v=@System.Configuration.ConfigurationManager.AppSettings["version"]" rel="stylesheet">
+    <style>
+        .content-wrapper {
+            background: #fff
+        }
+    </style>
+</head>
+
+<body>
+    <section class="content-wrapper" style="padding-left: 0;background:none">
+        @{
+            ViewBag.Title = "Error";
+            Layout = null;
+        }
+        <section class="header-banner-2">
+            <div class="col-xs-12">
+                <div class="col-xs-12 col-md-6 header-content">
+                    <div class="col-xs-12">
+                        <h1 class="heading">Error</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="col-xs-12" style="padding: 10px">
+            <div class="col-xs-12 box box-default default-top-border text-center" style="height: 300px;padding-top: 75px">
+                <div class="error">
+                    <i class="error-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="64px" height="64px" viewBox="0 0 16 16" enable-background="new 0 0 16 16" xml:space="preserve"><path fill="#DA2128" d="M8,0C3.589,0,0,3.589,0,8s3.589,8,8,8s8-3.589,8-8S12.411,0,8,0L8,0z M8,15.001c-3.86,0-7-3.141-7-7.001c0-3.86,3.14-7,7-7c3.86,0,7,3.14,7,7C15,11.86,11.86,15.001,8,15.001L8,15.001z M8,15.201"></path><g><path fill="#DA2128" d="M7.969,4.654c-0.357,0-0.646,0.29-0.646,0.646v3.815c0,0.356,0.289,0.646,0.646,0.646s0.646-0.29,0.646-0.646V5.3C8.615,4.944,8.326,4.654,7.969,4.654z"></path></g><path fill="#DA2128" d="M8.426,10.691c-0.12-0.12-0.287-0.189-0.457-0.189c-0.169,0-0.337,0.069-0.457,0.189s-0.189,0.286-0.189,0.457c0,0.17,0.069,0.336,0.189,0.457s0.288,0.188,0.457,0.188c0.17,0,0.337-0.067,0.457-0.188s0.189-0.287,0.189-0.457C8.615,10.978,8.546,10.812,8.426,10.691z"></path></svg></i>
+                    @if (TempData["ErrorMessage"] != null)
+                    {
+                        <h2>@TempData["ErrorMessage"]</h2>
+                    }
+                    else
+                    {
+                        <h2>Something went wrong while processing your request. please try again later</h2>
+                    }
+                    @Html.ActionLink("Please click here", "Index", "Default", null, null)
+                </div>
+            </div>
+        </section>
+    </section>
+</body>
+</html>

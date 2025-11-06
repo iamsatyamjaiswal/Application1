@@ -1,0 +1,1804 @@
+﻿@model BoomiWebUI.Models.PassThrough
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Areas/WebUi/Views/Shared/_Layout.cshtml";
+}
+
+<div class="page-content-scope">
+    <div class="new-user-container-body">
+
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="box-body input-label-align">
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12 ">
+
+
+                            <div class="card-body">
+                                <div class="col-lg-12 col-md-12 col-sm-12 col-sm-12">
+
+
+                                    <div class="box-body">
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Interface Name
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+                                                    @Html.TextBoxFor(m => m.InterfaceName, new { @id = "txtInterfaceName", @class = "form-control" })
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+                                                <button type="button" class="btn btn-default" id="search" title="Search" onclick="GetDetails()"><i class="fa fa-search"></i></button>
+                                            </div>
+                                            <div class="col-lg-4">
+                                                <label><input type="checkbox" value="" id="viewOnlyCheckBox" onclick="ShowViewFileds()" /> <strong style="font-size:14px;margin-left:5px">   Show view only fields</strong></label>
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Transfer Pattern
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+                                                    @Html.DropDownListFor(model => model.TransferPattern, new List<SelectListItem>
+        { new SelectListItem{Text="Please Select", Value=""},
+         new SelectListItem{Text="FTPtoFTP", Value="queCommonRouting#queToMFTSourcePattern#queToMFTSource#queToMFTDestination"},
+           new SelectListItem{Text="FTPtoSFTP", Value="queCommonRouting#queToMFTSourcePattern#queToMFTSource#queToMFTDestination"},
+             new SelectListItem{Text="SFTPtoFTP", Value="queCommonRouting#queToMFTSourcePattern#queToMFTSource#queToMFTDestination"},
+                              new SelectListItem{Text="SFTPtoSFTP", Value="queCommonRouting#queToMFTSourcePattern#queToMFTSource#queToMFTDestination"},
+                                               new SelectListItem{Text="DropzonetoFTP", Value="queCommonRouting#queInterfaceCommon#queToMFTDestination"},
+                                               new SelectListItem{Text="DropzonetoSFTP", Value="CommonRouting#MoveFilesToPassThrough#MFTDestinationFTP"},
+                                               }
+                                               , new { @class = "form-control", @id = "ddltransfer" })
+
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-6">
+
+                                            </div>
+
+                                        </div>
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Scheduler Enabled
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.SchedulerEnabled, new List<SelectListItem>
+     { new SelectListItem{Text="Please Select", Value=""},
+      new SelectListItem{Text="Yes", Value="Y"},
+       new SelectListItem{Text="No", Value="N"},
+
+                                            }
+                                            , new { @class = "form-control", @id = "ddlsheduleEnable" })
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                JCAPS Server Folder enabled(DZ enabled)
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.JCAPSServerEnabled, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="Yes", Value="Y"},
+new SelectListItem{Text="No", Value="N"},
+
+                         }
+                         , new { @class = "form-control", @id = "ddlJcapsServer" })
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    @*Schedule Interface*@
+
+                                    <div class="box-body">
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <label style="color:red;font-weight:bold">  Schedule Interface Run(in EST)</label>
+
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+                                                <label style="color:red;font-weight:bold">
+                                                    For Dropzone Enabled Interface
+                                                </label>
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+
+                                                Minute <br /> <a id="pop_minute" href="javascript:void(0)"><img src="~/images/info.png" onclick="ShowAlertInfo('pop_minute')" height="13" width="15" border="1"></a>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+                                                    <input type="text" class="form-control" id="txtMinute" placeholder="Enter Minute">
+
+
+
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Dropzone Directory
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtDropzoneDirectory" placeholder="Enter Dropzone Directory">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+                                        <br />
+
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Hour <br /> <a id="pop_hour" href="javascript:void(0)"><img src="~/images/info.png" onclick="ShowAlertInfo('pop_hour')" height="13" width="15" border="1"></a>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtHour" placeholder="Enter Hour">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Dropzone Filename
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtDropzoneFileName" placeholder="Enter Dropzone Filename">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Day of Month<br /> <a id="pop_day_of_month" href="javascript:void(0)"><img src="~/images/info.png" onclick="ShowAlertInfo('pop_day_of_month')" height="13" width="15" border="1"></a>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtDayofMonth" placeholder="Enter Day of month">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Filename is Pattern
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    @Html.DropDownListFor(model => model.FilenamePattern, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="True", Value="true"},
+new SelectListItem{Text="False", Value="false"},
+
+                         }
+                         , new { @class = "form-control", @id = "ddlFilePattern" })
+
+
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Month <br /> <a id="pop_month" href="javascript:void(0)"><img src="~/images/info.png" onclick="ShowAlertInfo('pop_month')" height="13" width="15" border="1"></a>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtMonth" placeholder="Enter month">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Which_Dropzone
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.Which_Dropzone, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="DFC", Value="DFC"},
+new SelectListItem{Text="SDFC", Value="SDFC"},
+
+                         }
+                         , new { @class = "form-control", @id = "ddlDropzone" })
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Weekday  <br /> <a id="pop_weekday" href="javascript:void(0)"><img src="~/images/info.png" onclick="ShowAlertInfo('pop_weekday')" height="13" width="15" border="1"></a>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtWeekday" placeholder="Enter Weekday">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-6">
+
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    @*Source Information*@
+                                    <div class="box-body">
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <label style="color:red;font-weight:bold">
+                                                    Source Information
+                                                    (*Leave them empty for Dropzone based interfaces)
+                                                </label>
+
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+                                                <label style="color:red;font-weight:bold">
+                                                    Target Information
+                                                </label>
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source System
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceSystem" placeholder="Enter Source System">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target System
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetSystem" placeholder="Enter Destination System">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Application
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceApplication" placeholder="Enter Source Application">
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source HostName
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceHostName" placeholder="Enter Source HostName">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target HostName
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetHostName" placeholder="Enter Dest HostName">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Port
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourcePort" placeholder="Enter Source Port">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target Port
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargtPort" placeholder="Enter Dest Port">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source UserName
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceUserName" placeholder="Enter Source Username">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target UserName
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetUserName" placeholder="Enter Target Username">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Password
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="password" class="form-control" id="txtSourcePassword" placeholder="Enter Source Password">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target Password
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="password" class="form-control" id="txtTargetPassword" placeholder="Enter Dest Password">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Input Location <br />
+                                                <label style="color:red">
+                                                    Eg. For root, enter '/'
+                                                </label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceInputLocation" placeholder="Enter Source Input Location">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target Output Location
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetOutputLocation" placeholder="Enter Dest Output Location">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Search Sub-directory
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    @Html.DropDownListFor(model => model.Search_SubDirectory, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="True", Value="true"},
+new SelectListItem{Text="False", Value="false"},
+
+                         }
+                         , new { @class = "form-control", @id = "ddlSearchSub" })
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source FileName <br />
+                                                <label style="color:red">
+                                                    Eg. For any file, put *
+                                                </label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceFileName" placeholder="Enter Source FileName">
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target FileName
+                                                <br />
+                                                <label style="color:red">
+                                                    (*Leave empty if target filename to be same as source)
+                                                </label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetFileName" placeholder="Enter Dest FileName">
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Exact Filename
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.ExactFilename, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="False", Value="true"},
+new SelectListItem{Text="True", Value="false"},
+
+                      }
+                      , new { @class = "form-control", @id = "ddlExactFileName" })
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Alert If File Not Found<br />
+                                                <label style="color:red">
+                                                    Ignore when file pattern not found
+                                                </label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+
+                                                    @Html.DropDownListFor(model => model.AlertIfFileNotFound, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="Yes", Value="N"},
+new SelectListItem{Text="No", Value="Y"},
+
+                         }
+                         , new { @class = "form-control", @id = "ddlAlert" })
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Operating System
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.SourceOperatingSystem, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="UNIX", Value="UNIX"},
+new SelectListItem{Text="Windows -- NT4.0", Value="NT4.0"},
+
+
+                      }
+                      , new { @class = "form-control", @id = "ddlSource" })
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target Operating System
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    @Html.DropDownListFor(model => model.TargetOperatingSystem, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="UNIX", Value="UNIX"},
+new SelectListItem{Text="Windows -- NT4.0", Value="NT4.0"},
+
+                      }
+                      , new { @class = "form-control", @id = "ddlTargetOperating" })
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source File Mode
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+                                                    @Html.DropDownListFor(model => model.SourceFileMode, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="ASCII", Value="ASCII"},
+new SelectListItem{Text="BINARY", Value="BINARY"},
+
+                      }
+                      , new { @class = "form-control", @id = "ddlSourceFileMode" })
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target File Mode
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.TargetFileMode, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="ASCII", Value="ASCII"},
+new SelectListItem{Text="BINARY", Value="BINARY"},
+
+    }
+    , new { @class = "form-control", @id = "ddlTargetFileMode" })
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Post Action Type
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    @Html.DropDownListFor(model => model.SourcePostActionType, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="Archive", Value="ARCHIVE"},
+new SelectListItem{Text="Delete", Value="DELETE"},
+new SelectListItem{Text="None", Value="NONE"},
+    }
+    , new { @class = "form-control", @id = "ddlSourcePostAction" })
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Source Archive Location
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+
+                                                    <input type="text" class="form-control" id="txtSourceArchive" placeholder="Enter Source Archive Location">
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Archive File To Be Overwrite?
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.ArchiveFileToBeOverwrite, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="Yes", Value="Y"},
+new SelectListItem{Text="No", Value="NULL"}
+
+}
+, new { @class = "form-control", @id = "ddlArchiveFile" })
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                    @*Email Configurations*@
+
+                                    <div class="box-body">
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <label style="color:red;font-weight:bold">
+                                                    Email Configurations
+                                                </label>
+
+                                            </div>
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                CMSF Support Email Level
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+
+                                                    @Html.DropDownListFor(model => model.CMSFSupportEmailLevel, new List<SelectListItem>
+{ new SelectListItem{Text="Please Select", Value=""},
+new SelectListItem{Text="LOG,WARN,ALERT", Value="1"},
+new SelectListItem{Text="WARN,ALERT", Value="2"},
+new SelectListItem{Text="ALERT", Value="3"}
+}
+, new { @class = "form-control", @id = "ddlCMSFSupport" })
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Warn Email To
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtWarnEmaiTo" placeholder="Enter Warn Email To">
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Alert Email To
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtAlertEmailTo" placeholder="Enter Alert Email To">
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Log Email To
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtLogEmailTo" placeholder="Enter Log Email To">
+                                                </div>
+
+
+                                            </div>
+
+
+                                            <div class="col-lg-6">
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="box-body" id="dvViewDetails" style="display:none">
+
+                                        <div class="row">
+                                            <div class="col-lg-6">
+
+                                            </div>
+
+
+                                            <div class="col-lg-5 col-md-12 col-sm-12 col-xs-12">
+                                                <label style="color:red;font-weight:bold">  VIEW ONLY FIELDS</label>
+
+
+
+                                            </div>
+
+                                            <div class="col-lg-1">
+
+                                            </div>
+
+
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Sync
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSync" placeholder="Enter Sync" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Channel Type
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtChannleType" placeholder="EMAIL" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Transaction Pattern
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTransactionPattern" placeholder="Enter Transaction Pattern AutoFill" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Interface Email Enable: <label style="color:red">
+                                                    Disable by default To enable the interface mail feature please contact admin
+                                                </label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtInterfaceMailEnable" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                EAI Directory Prefix
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtEAIDirectoryPrefix" placeholder="Enter EAI Directory Prefix AutoFill" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Interface Email To
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtInterfaceEmailTo" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Message Selector Names
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtMessageSelecterNames" placeholder="Enter Message Selector Names AutoFill" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Interface Email Name
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtInterfaceEmailName" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Correlation ID
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtCorrectionID" placeholder="Enter Correlation ID Autofill" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Source FTP Type
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourceFtpType" placeholder="Enter Source FTP Type Autofill " disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Message Selector Values
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtMessageSelecterValues" placeholder="Enter Message Selector Values AutoFill" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target FTP Type
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetFtpType" placeholder="Enter Dest FTP Type Autofill" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Identifier
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtIdentifier" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                File Name Usage Guide Source
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtFileNameUsage" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Message Target
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" placeholder="Fixed Values" class="form-control" id="txtMessageTarget" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                File Name Usage Guide Source Pattern
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtFileNameUsageGuide" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Message Selector Name
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" placeholder="Enter Message Selector Names AutoFill" class="form-control" id="txtMessageSelecterName" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Active/Passive <label style="color:red"> * Passive by default if need to update to active contact admin</label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtActivePassive" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Message Selector Value
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" placeholder="Enter Message Selector Value AutoFill" class="form-control" id="txtMessageSelectorValue" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Source Post Filename
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtSourcePostFileName" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Target File Name Usage Guide
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetFilenameGuide" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Correlated File
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtcorrelatedFile" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Unique Matched File
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtUniqueMatchFile" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Target Active/Passive <label style="color:red">* Passive by default if need to update to active contact admin</label>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetActviePassive" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+                                        <br />
+                                        <div class="row">
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                            <div class="col-lg-2">
+                                                Target Post Action Type
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtTargetPostActionType" disabled>
+                                                </div>
+
+
+                                            </div>
+
+                                            <div class="col-lg-2">
+                                                Multiple Publish To JMS
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-12 col-sm-12 col-xs-12">
+                                                <!--siteNameSection start-->
+
+                                                <div class="form-group">
+
+                                                    <input type="text" class="form-control" id="txtMultiplePublishJMS" disabled>
+                                                </div>
+
+
+                                            </div>
+                                            <div class="col-lg-1">
+
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+
+                                    <div class="box-body">
+                                        <div class="row">
+                                            <div class="col-lg-4">
+
+                                            </div>
+                                            <div class="col-lg-4">
+                                                <input type="hidden" id="resourcesPrefix" name="resourcesPrefix" value="http://10.55.226.112:8080/jcapsPassThroughQA" />
+                                                <button id="btnEnable" class="btn btn-primary">Enable</button> &nbsp;&nbsp;&nbsp;&nbsp;
+                                                <button id="btnDisable" class="btn btn-primary">Disable</button> &nbsp;&nbsp;&nbsp;&nbsp;
+                                                <button id="btnSubmit" onclick="SaveDetails()" class="btn btn-primary">Save</button>
+                                            </div>
+
+
+                                            <div class="col-lg-4">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    @* Model popup for Infomation *@
+
+
+    <div id="AlertModalMessage" class="small-modal modal fade" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Information</h3>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body modal-body-padding-close ">
+
+                    <div id="successMessage" style="display:block">
+                        <div class="col-xs-12 text-center">
+                            <br />
+
+                            <div class="row">
+                                <p id="successMsg" style="color :red"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center" style="padding-bottom: 10px">
+                    <button type="button" class="btn btn-sm btn-default wi-100" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="successModalMessage" class="small-modal modal fade" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body modal-body-padding-close ">
+
+                    <div id="successMessage" style="display:block">
+                        <div class="col-xs-12 text-center">
+                            <br />
+                            <i class='success-icon'>
+                                <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' x='0px' y='0px' viewBox='0 2 98 98' style='enable-background: new 0 2 98 98;' xml:space='preserve' width='64' height='64'>
+                                <style type='text/css'>
+                                    .st0 {
+                                        fill: url(#SVGID_1_);
+                                    }
+
+
+
+                                    .st1 {
+                                        fill: url(#SVGID_2_);
+                                    }
+</style>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+                                <g><linearGradient id='SVGID_1_' gradientUnits='userSpaceOnUse' x1='49.1193' y1='15.25' x2='49.1193' y2='94.6139'><stop offset='0' style='stop-color: #00EFD1' /><stop offset='1' style='stop-color: #00ACEA' /></linearGradient><path class='st0' d='M63.2,40.7L44.1,58.9L35,49.5c-1.2-1.2-3.1-1.2-4.2-0.1c-1.2,1.2-1.2,3.1-0.1,4.2l11.2,11.5   c0.6,0.6,1.4,0.9,2.1,0.9s1.5-0.3,2.1-0.8L67.4,45c1.2-1.1,1.3-3,0.1-4.2S64.4,39.6,63.2,40.7z' /><linearGradient id='SVGID_2_' gradientUnits='userSpaceOnUse' x1='49' y1='15.25' x2='49' y2='94.6139'><stop offset='0' style='        stop-color: #00EFD1' /><stop offset='1' style='        stop-color: #00ACEA' /></linearGradient><path class='st1' d='M49,16c-20.4,0-37,16.6-37,37s16.6,37,37,37s37-16.6,37-37S69.4,16,49,16z M49,84c-17.1,0-31-13.9-31-31   s13.9-31,31-31s31,13.9,31,31S66.1,84,49,84z' /></g></svg>
+                            </i>
+                            <div class="row">
+                                <p id="EnablesuccessMsg">rerererer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center" style="padding-bottom: 10px">
+                    <button type="button" class="btn btn-sm btn-default wi-100" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="overlay-wrap" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background: rgba(0,0,0,0.8);z-index:99;display:none;" id="dvOverlay">
+        <span style="position:fixed;top:0;right:0;bottom:0;left:0;margin:auto auto;width:150px;height:42px;color:#fff;text-align:center;font-size:14px">Please Wait....</span>
+    </div>
+</div>
+
+<script src="~/Scripts/UserScript/PassThrough.js"></script>

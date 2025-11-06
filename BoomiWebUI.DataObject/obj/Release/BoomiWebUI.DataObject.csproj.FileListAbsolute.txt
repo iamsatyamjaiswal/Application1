@@ -1,0 +1,12 @@
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.DataObject\bin\Release\BoomiWebUI.DataObject.dll
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.DataObject\bin\Release\BoomiWebUI.DataObject.pdb
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.csproj.CoreCompileInputs.cache
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.dll
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.pdb
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.csprojAssemblyReference.cache
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.DataObject\bin\Release\BoomiWebUI.DataObject.dll
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.DataObject\bin\Release\BoomiWebUI.DataObject.pdb
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.csprojAssemblyReference.cache
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.csproj.CoreCompileInputs.cache
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.dll
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.DataObject\obj\Release\BoomiWebUI.DataObject.pdb

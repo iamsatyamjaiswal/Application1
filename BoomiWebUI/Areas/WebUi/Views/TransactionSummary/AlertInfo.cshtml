@@ -1,0 +1,160 @@
+﻿@{
+    ViewBag.Title = "AlertInfo";
+    Layout = "~/Areas/WebUi/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .general-card .form-group {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .col-lg-2 {
+        width: 20% !important;
+    }
+</style>
+<link href="~/Scripts/DataTables/datatables.min.css" rel="stylesheet" />
+<div>
+    <!--start page content -->
+    <div class="page-content-scope">
+        <div class="new-user-container-body">
+            <div class="box-body input-label-align">
+
+                <div class="card general-card ">
+                    <h4 class="card-title">
+                        <span>Interface Statistics- Alert Info</span>
+                    </h4>
+                    <div class="card-body">
+
+                        <div class="row">
+
+                            <div class="form-group col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                                <label for="fromDate">From Date</label>
+                                <input type="date" class="form-control" value="" placeholder="yyyy-MM-dd" name="fromDate" id="fromDate" min="1900-01-01" max="9999-12-31">
+                            </div>
+
+
+                            <div class="form-group col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                                <label for="select-company">To Date</label>
+                                <input type="date" class="form-control" name="endDate" id="endDate" max="9999-12-31">
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="form-group mt-20">
+                                    <input type="button" onclick="NewSearch()" id="btnView" class="btn btn-primary" value="View" />
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="form-group col-lg-2 col-md-2 col-sm-6 col-xs-12">
+                                <label for="ddlProject">Project</label>
+                                <select class="form-control" id="ddlProject" onchange="NewSearch()">
+                                    <option value="">Select Project</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group col-lg-2 col-md-2 col-sm-6 col-xs-12">
+                                <label>Interface ID</label>
+                                <select class="form-control" id="ddlInterface" onchange="NewSearch()">
+                                    <option value="">Select Interface ID</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group col-lg-2 col-md-2 col-sm-6 col-xs-12">
+                                <label>Exception Code</label>
+
+                                <select class="form-control" id="ddlExceptionCode" onchange="NewSearch()">
+                                    <option value="">Select Exception Code</option>
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group col-lg-2 col-md-2 col-sm-12 col-xs-12">
+                                <label>Exception Name</label>
+
+                                <select class="form-control" id="ddlExceptionName" onchange="NewSearch()">
+                                    <option value="">Select Exception Name</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group col-lg-2 col-md-2 col-sm-6 col-xs-12">
+                                <label>Exception Description</label>
+
+                                <select class="form-control" id="ddlExceptionDescription" onchange="NewSearch()">
+                                    <option value="">Select Exception Description</option>
+
+                                </select>
+
+                            </div>
+                         
+                        </div>
+                       
+                              
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <!--CDS Information end-->
+                <!--Optional CDS Information start-->
+
+                <div class="row">
+                    <div class="col-lg-12 col-md-12 col-sm-12 ">
+                        <div class="card general-card">
+                            <h4 class="card-title">
+                                <span>Transaction Details(Alert Info)</span>
+
+
+
+                            </h4>
+                            <div class="card-body">
+                                <div id="dvScrollLeft" class="col-xs-12 table-custom" style="overflow:auto;max-height:380px">
+
+
+
+                                    <div id="dvtransaction" style="margin-top:10px">
+
+                                        <table id="tblPagingTable" class='table table-striped' style='margin-top: 20px'>
+                                            <thead>
+                                                <tr>
+
+                                                    <th>PROJECT</th>
+                                                    <th style="min-width:120px;">INTERFACE ID</th>
+                                                    <th style="min-width:190px;">CMSFAPI CREATE DATE TIME</th>
+                                                    <th style="min-width:120px;">SOURCE SYSTEM</th>
+                                                    <th style="min-width:150px;">SOURCE APPLICATION</th>
+                                                    <th style="min-width:120px;">TARGETSYSTEM</th>
+                                                    <th>IDENTIFIER</th>
+                                                    <th style="min-width:120px;">EXCEPTION CODE</th>
+                                                    <th style="min-width:120px;">EXCEPTION NAME</th>
+                                                    <th style="min-width:175px;">EXCEPTION DESCRIPTION</th>
+                                                    <th style="min-width:150px;">EXCEPTION MESSAGE</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                            </tbody>
+
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                   
+                
+            </div>
+        </div>
+    </div>
+    <!--end page content -->
+   
+<script src="~/Scripts/DataTables/datatables.min.js"></script>
+<script src="~/Scripts/UserScript/TransactionAlertInfo.js"></script>

@@ -1,0 +1,5 @@
+2024-11-11 10:21:34,721 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-11 10:21:44,850 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-11 10:23:31,384 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-11 10:25:38,865 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-11 10:26:10,130 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Object reference not set to an instance of an object.  Code:-2147467261

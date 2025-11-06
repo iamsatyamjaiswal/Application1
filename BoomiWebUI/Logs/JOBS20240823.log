@@ -1,0 +1,2 @@
+2024-08-23 13:08:48,212 [11] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 ORA-00942: table or view does not exist  Code:-2147467259
+2024-08-23 13:09:41,919 [14] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 ORA-00942: table or view does not exist  Code:-2147467259

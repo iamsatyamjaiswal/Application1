@@ -1,0 +1,15 @@
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.Models\bin\Release\BoomiWebUI.Models.dll
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.Models\bin\Release\BoomiWebUI.Models.pdb
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.csprojAssemblyReference.cache
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.csproj.CoreCompileInputs.cache
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.dll
+C:\SMRC_WebApp\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.pdb
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\bin\Release\BoomiWebUI.Models.dll
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\bin\Release\BoomiWebUI.Models.pdb
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\bin\Release\Newtonsoft.Json.dll
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\bin\Release\Newtonsoft.Json.xml
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.csprojAssemblyReference.cache
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.csproj.CoreCompileInputs.cache
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.csproj.CopyComplete
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.dll
+C:\Users\Satish.Prajapati\Downloads\Practice\c#\MTSL\BoomiWebUI\BoomiWebUI.Models\obj\Release\BoomiWebUI.Models.pdb

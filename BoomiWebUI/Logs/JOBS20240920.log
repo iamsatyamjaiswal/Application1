@@ -1,0 +1,3 @@
+2024-09-20 18:02:53,160 [9] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReportingAccess Action : BindConfigCheckbox Clent IP : ::1 ORA-03113: end-of-file on communication channel
+Process ID: 120243
+Session ID: 1520 Serial number: 52145  Code:-2147467259

@@ -1,0 +1,4 @@
+2024-10-28 13:18:39,375 [10] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Object reference not set to an instance of an object.  Code:-2147467261
+2024-10-28 15:02:18,263 [7] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Object reference not set to an instance of an object.  Code:-2147467261
+2024-10-28 15:37:32,268 [7] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Object reference not set to an instance of an object.  Code:-2147467261
+2024-10-28 15:42:03,392 [11] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Object reference not set to an instance of an object.  Code:-2147467261

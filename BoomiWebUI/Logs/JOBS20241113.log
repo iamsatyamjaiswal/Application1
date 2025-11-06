@@ -1,0 +1,22 @@
+2024-11-13 10:21:36,756 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 The view 'DownloadMesReport' or its master was not found or no view engine supports the searched locations. The following locations were searched:
+~/Areas/WebUi/Views/MESReporting/DownloadMesReport.aspx
+~/Areas/WebUi/Views/MESReporting/DownloadMesReport.ascx
+~/Areas/WebUi/Views/Shared/DownloadMesReport.aspx
+~/Areas/WebUi/Views/Shared/DownloadMesReport.ascx
+~/Views/MESReporting/DownloadMesReport.aspx
+~/Views/MESReporting/DownloadMesReport.ascx
+~/Views/Shared/DownloadMesReport.aspx
+~/Views/Shared/DownloadMesReport.ascx
+~/Areas/WebUi/Views/MESReporting/DownloadMesReport.cshtml
+~/Areas/WebUi/Views/MESReporting/DownloadMesReport.vbhtml
+~/Areas/WebUi/Views/Shared/DownloadMesReport.cshtml
+~/Areas/WebUi/Views/Shared/DownloadMesReport.vbhtml
+~/Views/MESReporting/DownloadMesReport.cshtml
+~/Views/MESReporting/DownloadMesReport.vbhtml
+~/Views/Shared/DownloadMesReport.cshtml
+~/Views/Shared/DownloadMesReport.vbhtml  Code:-2146233079
+2024-11-13 11:06:47,706 [15] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot implicitly convert type 'string' to 'System.Collections.Generic.List<BoomiWebUI.Models.MesReporting.Payloads.MES_Report_CockpitBackflush>'  Code:-2146233088
+2024-11-13 14:45:13,790 [39] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : FillSiteName Clent IP : ::1 ORA-03113: end-of-file on communication channel
+Process ID: 89262
+Session ID: 1508 Serial number: 6385  Code:-2147467259
+2024-11-14 11:37:06,683 [62] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Reprocess Action : Index Clent IP : ::1 ORA-12571: TNS:packet writer failure  Code:-2147467259

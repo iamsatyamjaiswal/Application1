@@ -1,0 +1,77 @@
+﻿@using System.Web.Mvc
+@{
+    ViewBag.Title = "Reprocess";
+    Layout = "~/Areas/WebUi/Views/Shared/_Layout.cshtml";
+}
+
+<script src="~/Scripts/UserScript/DownloadPayload.js"></script>
+<div>
+    <!--start page content -->
+    <div class="page-content-scope">
+        <div class="new-user-container-body">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="box-body input-label-align">
+                        <form method="post" asp-controller="DownloadPayload" asp-action="DownloadPayloadFile">
+
+                            <div class="row">
+                          
+
+
+                                <div class="col-lg-12 col-md-12 col-sm-12 ">
+                                    <div class="card general-card ">
+                                        <h4 class="card-title">
+                                            <span>Download Payload</span>
+
+
+
+                                        </h4>
+                                        <div class="card-body">
+                                            <div class="row">
+                                                <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12">
+                                                    <!--siteNameSection start-->
+                                                    <div class="eSiteName ">
+                                                        <div class="form-group">
+                                                            <label for="select-company" class="control-label" style="top:0px">Identifier</label>
+                                                            <input type="text" class="form-control" id="txtIDENTIFIER">
+                                                            <span class="text-danger" id="dvError"></span>
+                                                        </div>
+                                                    </div>
+                                                    <!--siteNameSection end-->
+                                                </div>
+                                                <div class="col-lg-2">
+                                                    <!-- search button -->
+                                                    <button type="button" id="btnDownload" class="btn btn-primary">Download</button>  <br />
+                                                    <!-- search button end -->
+                                                </div>
+
+
+                                            </div>
+                                            <div class="row">                                               
+                                               
+                                                <br /> 
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--end page content -->
+    @* Loader Div *@
+<div class="overlay-wrap" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background: rgba(0,0,0,0.8);z-index:99;display:none;" id="dvOverlay">
+    <span style="position:fixed;top:0;right:0;bottom:0;left:0;margin:auto auto;width:150px;height:42px;color:#fff;text-align:center;font-size:14px">Please Wait...</span>
+</div>
+</div>
+
+
+

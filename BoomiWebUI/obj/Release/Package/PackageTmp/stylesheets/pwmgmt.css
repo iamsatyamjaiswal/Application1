@@ -1,0 +1,256 @@
+﻿@font-face {
+    font-family: roboto_condensedregular;
+    src: url(fonts/roboto/RobotoCondensed-Regular-webfont.eot);
+    src: local('Roboto Condensed Regular'), url(fonts/roboto/RobotoCondensed-Regular-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/RobotoCondensed-Regular-webfont.woff) format('woff'), url(fonts/roboto/RobotoCondensed-Regular-webfont.ttf) format('truetype'), url(fonts/roboto/RobotoCondensed-Regular-webfont.svg#roboto_condensedregular) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotoblack;
+    src: url(fonts/roboto/Roboto-Black-webfont.eot);
+    src: local('Roboto Black'), url(fonts/roboto/Roboto-Black-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-Black-webfont.woff) format('woff'), url(fonts/roboto/Roboto-Black-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-Black-webfont.svg#robotoblack) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotoblack_italic;
+    src: url(fonts/roboto/Roboto-BlackItalic-webfont.eot);
+    src: local('Roboto Black Italic'), url(fonts/roboto/Roboto-BlackItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-BlackItalic-webfont.woff) format('woff'), url(fonts/roboto/Roboto-BlackItalic-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-BlackItalic-webfont.svg#robotoblack_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotobold;
+    src: url(fonts/roboto/Roboto-Bold-webfont.eot);
+    src: local('Roboto Bold'), url(fonts/roboto/Roboto-Bold-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-Bold-webfont.woff) format('woff'), url(fonts/roboto/Roboto-Bold-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-Bold-webfont.svg#robotobold) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: roboto_condensedbold_italic;
+    src: url(fonts/roboto/RobotoCondensed-BoldItalic-webfont.eot);
+    src: local('Roboto Condensed Bold Italic'), url(fonts/roboto/RobotoCondensed-BoldItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/RobotoCondensed-BoldItalic-webfont.woff) format('woff'), url(fonts/roboto/RobotoCondensed-BoldItalic-webfont.ttf) format('truetype'), url(fonts/roboto/RobotoCondensed-BoldItalic-webfont.svg#roboto_condensedbold_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotobold_italic;
+    src: url(fonts/roboto/Roboto-BoldItalic-webfont.eot);
+    src: local('Roboto Bold Italic'), url(fonts/roboto/Roboto-BoldItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-BoldItalic-webfont.woff) format('woff'), url(fonts/roboto/Roboto-BoldItalic-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-BoldItalic-webfont.svg#robotobold_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: roboto_condenseditalic;
+    src: url(fonts/roboto/RobotoCondensed-Italic-webfont.eot);
+    src: local('Roboto Condensed Italic'), url(fonts/roboto/RobotoCondensed-Italic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/RobotoCondensed-Italic-webfont.woff) format('woff'), url(fonts/roboto/RobotoCondensed-Italic-webfont.ttf) format('truetype'), url(fonts/roboto/RobotoCondensed-Italic-webfont.svg#roboto_condenseditalic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotoitalic;
+    src: url(fonts/roboto/Roboto-Italic-webfont.eot);
+    src: local('Roboto Italic'), url(fonts/roboto/Roboto-Italic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-Italic-webfont.woff) format('woff'), url(fonts/roboto/Roboto-Italic-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-Italic-webfont.svg#robotoitalic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotolight;
+    src: url(fonts/roboto/Roboto-Light-webfont.eot);
+    src: local('Roboto Light'), url(fonts/roboto/Roboto-Light-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-Light-webfont.woff) format('woff'), url(fonts/roboto/Roboto-Light-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-Light-webfont.svg#robotolight) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: roboto_condensedlight;
+    src: url(fonts/roboto/RobotoCondensed-Light-webfont.eot);
+    src: local('Roboto Condensed Light'), url(fonts/roboto/RobotoCondensed-Light-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/RobotoCondensed-Light-webfont.woff) format('woff'), url(fonts/roboto/RobotoCondensed-Light-webfont.ttf) format('truetype'), url(fonts/roboto/RobotoCondensed-Light-webfont.svg#roboto_condensedlight) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: roboto_condensedlight_italic;
+    src: url(fonts/roboto/RobotoCondensed-LightItalic-webfont.eot);
+    src: local('Roboto Condensed Light Italic'), url(fonts/roboto/RobotoCondensed-LightItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/RobotoCondensed-LightItalic-webfont.woff) format('woff'), url(fonts/roboto/RobotoCondensed-LightItalic-webfont.ttf) format('truetype'), url(fonts/roboto/RobotoCondensed-LightItalic-webfont.svg#roboto_condensedlight_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotolight_italic;
+    src: url(fonts/roboto/Roboto-LightItalic-webfont.eot);
+    src: local('Roboto Light Italic'), url(fonts/roboto/Roboto-LightItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-LightItalic-webfont.woff) format('woff'), url(fonts/roboto/Roboto-LightItalic-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-LightItalic-webfont.svg#robotolight_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotomedium;
+    src: url(fonts/roboto/Roboto-Medium-webfont.eot);
+    src: local('Roboto Medium'), url(fonts/roboto/Roboto-Medium-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-Medium-webfont.woff) format('woff'), url(fonts/roboto/Roboto-Medium-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-Medium-webfont.svg#robotomedium) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotomedium_italic;
+    src: url(fonts/roboto/Roboto-MediumItalic-webfont.eot);
+    src: local('Roboto Medium Italic'), url(fonts/roboto/Roboto-MediumItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-MediumItalic-webfont.woff) format('woff'), url(fonts/roboto/Roboto-MediumItalic-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-MediumItalic-webfont.svg#robotomedium_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotothin;
+    src: url(fonts/roboto/Roboto-Thin-webfont.eot);
+    src: local('Roboto Thin'), url(fonts/roboto/Roboto-Thin-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-Thin-webfont.woff) format('woff'), url(fonts/roboto/Roboto-Thin-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-Thin-webfont.svg#robotothin) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: robotothin_italic;
+    src: url(fonts/roboto/Roboto-ThinItalic-webfont.eot);
+    src: local('Roboto Thin Italic'), url(fonts/roboto/Roboto-ThinItalic-webfont.eot?#iefix) format('embedded-opentype'), url(fonts/roboto/Roboto-ThinItalic-webfont.woff) format('woff'), url(fonts/roboto/Roboto-ThinItalic-webfont.ttf) format('truetype'), url(fonts/roboto/Roboto-ThinItalic-webfont.svg#robotothin_italic) format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'web_symbolsregular';
+    src: url('../fonts/websymbols-regular-webfont.eot');
+    src: url('../fonts/websymbols-regular-webfont.eot?#iefix') format('embedded-opentype'), url('../fonts/websymbols-regular-webfont.woff') format('woff'), url('../fonts/websymbols-regular-webfont.ttf') format('truetype'), url('../fonts/websymbols-regular-webfont.svg#web_symbolsregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.main-header {
+    margin: -10px -10px 0; padding-left: 19px;
+}
+
+.main-header .logo {
+    font-family: robotoblack, Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    line-height: 1.2;
+    text-decoration: none;
+    text-shadow: none;
+    width: 100%;
+    color:#fff;
+    display: flex;
+    align-items: center;
+    height:50px;
+    padding-top: 2px}
+
+@media only screen and (min-width:767px) {
+    .main-header .logo {
+        width: auto;
+    }
+}
+
+.main-header .logo .logo-lg i {
+    display: block;
+    height: auto;
+    margin: 0;
+    padding: .75em 0 0
+}
+
+    .main-header .logo .logo-lg i svg {
+        display: block;
+        margin: 0 auto
+    }
+
+.main-header .logo .logo-lg strong {
+    display: block;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    text-align: center
+}
+
+.main-header .logo:hover {
+    background: 0 0;
+    background: rgba(0,0,0,.1)
+}
+
+.main-header .navbar-brand, .main-header .navbar-nav > li > a {
+    text-shadow: none
+}
+
+.main-header .navbar .nav > li > a > .label {
+    font-size: 71.4286%;
+    font-weight: 400;
+    height: auto;
+    line-height: 1.2;
+    min-width: 18px;
+    padding-bottom: 4px;
+    text-align: center;
+    font-family: robotoregular, Arial, Helvetica, sans-serif;
+    -webkit-border-radius: 1em;
+    -moz-border-radius: 1em;
+    -ms-border-radius: 1em;
+    -o-border-radius: 1em;
+    border-radius: 1em;
+    -moz-background-clip: padding;
+    -webkit-background-clip: padding-box;
+    -ms-background-clip: padding-box;
+    -o-background-clip: padding-box;
+    background-clip: padding-box
+}
+
+.skin-red .main-header {
+    background-color: #db2128;
+    position: relative;
+    font-family: robotoregular, Arial, Helvetica, sans-serif
+}
+
+
+        .skin-red .main-header .logo:hover {
+            background: transparent
+        }
+
+    .skin-red .main-header .navbar {
+        background-color: #da2127;
+        /*	margin: 0;*/
+        padding-right: 15px;
+        -webkit-transition: margin-left 0.3s ease-in-out;
+        -o-transition: margin-left 0.3s ease-in-out;
+        transition: margin-left 0.3s ease-in-out;
+        position: relative
+    }
+
+
+
+
+.style1 {
+    width: 172px;
+}
+
+.style2 {
+    height: 28px;
+}

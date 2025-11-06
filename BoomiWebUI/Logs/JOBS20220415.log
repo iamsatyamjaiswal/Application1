@@ -1,0 +1,1 @@
+2022-04-15 17:39:16,758 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Index Clent IP : 127.0.0.1 A connection was successfully established with the server, but then an error occurred during the pre-login handshake. (provider: SSL Provider, error: 0 - The wait operation timed out.)  Code:-2146232060

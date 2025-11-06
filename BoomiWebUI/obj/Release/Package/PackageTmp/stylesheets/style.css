@@ -1,0 +1,57 @@
+/* VISTEON STYLE SHEET */
+/* VERSION 1.0 */
+/* AUGUST 19, 2004 */
+/* Created by: Angel Haddad (ahaddad1) */
+
+body {
+	font-family: arial, helvetica, sans-serif;
+	font-weight: normal;
+	font-size: 10pt;
+}
+td {
+	color: #000000;
+	font-family: arial, helvetica, sans-serif;
+	font-weight: normal;
+	font-size: 10pt;
+}
+
+a {
+font-family:arial, helvetica, sans-serif; 
+font-size: 10pt;
+font-weight : normal;
+
+}
+a:link {
+font-family:arial, helvetica, sans-serif; 
+font-size: 10pt;
+font-weight : normal;
+}
+
+a:visited {
+font-family:arial, helvetica, sans-serif; 
+color:#000000;
+font-size: 10pt;
+font-weight : normal;
+}
+
+.copy {
+font-family:arial, helvetica, sans-serif; 	
+font-size: 8pt;
+color: #FFFFFF;
+font-weight: normal;
+}
+
+.head {
+font-family:arial, helvetica, sans-serif; 
+color:#FFFFFF;
+font-size: 14pt;
+font-weight: bold;
+}
+
+.red {
+font-family:arial, helvetica, sans-serif; 
+color:red;
+font-size: 10pt;
+}
+.style14 {font-size: 8pt}
+.style12 {font-size: 11pt; font-weight: bold; }

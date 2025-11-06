@@ -1,0 +1,87 @@
+[
+    {
+        "Interface_name": "BackflushScrap_SALCEDA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "CNTTRF_SAL_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "CockpitBackflush_KALUGA_IPG",
+        "TIMEZONE": "Europe/Moscow",
+        "ABBRIVATION": "RUSSIA"
+    },
+    {
+        "Interface_name": "CockpitBackflush_MEDINA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "CockpitBackflush_SALCEDA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "CockpitBackflush_VTL_IPG",
+        "TIMEZONE": "Asia/Bangkok",
+        "ABBRIVATION": "ICT"
+    },
+    {
+        "Interface_name": "CockpitBackflushScrap_KALUGA_IPG",
+        "TIMEZONE": "Europe/Moscow",
+        "ABBRIVATION": "RUSSIA"
+    },
+    {
+        "Interface_name": "CockpitBackflushScrap_VTL_IPG",
+        "TIMEZONE": "Asia/Bangkok",
+        "ABBRIVATION": "ICT"
+    },
+    {
+        "Interface_name": "ItemBackflushContainer_KALUGA_IPG",
+        "TIMEZONE": "Europe/Moscow",
+        "ABBRIVATION": "RUSSIA"
+    },
+    {
+        "Interface_name": "Material_MEDINA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "Material_RTL_IPG",
+        "TIMEZONE": "Asia/Bangkok",
+        "ABBRIVATION": "ICT"
+    },
+    {
+        "Interface_name": "Material_SALCEDA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "Morocco_Tetouan_Backflush_IPG",
+        "TIMEZONE": "Africa/Casablanca",
+        "ABBRIVATION": "WET/WEST"
+    },
+    {
+        "Interface_name": "Morocco_Tetouan_Bkf_Scrap_IPG",
+        "TIMEZONE": "Africa/Casablanca",
+        "ABBRIVATION": "WET/WEST"
+    },
+    {
+        "Interface_name": "ProdPlanning_SALCEDA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    },
+    {
+        "Interface_name": "SerialLabel_KALUGA_IPG",
+        "TIMEZONE": "Europe/Moscow",
+        "ABBRIVATION": "RUSSIA"
+    },
+    {
+        "Interface_name": "SerialLabel_SALCEDA_IPG",
+        "TIMEZONE": "Europe/Madrid",
+        "ABBRIVATION": "CET/CEST"
+    }
+]

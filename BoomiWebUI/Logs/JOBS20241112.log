@@ -1,0 +1,6 @@
+2024-11-12 18:31:44,273 [7] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Object reference not set to an instance of an object.  Code:-2147467261
+2024-11-12 18:32:03,304 [7] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-12 18:36:26,090 [8] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-13 10:11:21,225 [17] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 Cannot find column 0.  Code:-2146233080
+2024-11-13 10:11:22,363 [44] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 ORA-12571: TNS:packet writer failure  Code:-2147467259
+2024-11-13 10:11:44,747 [7] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : MESReporting Action : DownloadMesReport Clent IP : ::1 ORA-12571: TNS:packet writer failure  Code:-2147467259

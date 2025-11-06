@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ServiceInterface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <ServiceHeader>
+        <Key>CockpitBackflush_SALCEDA_IPG</Key>
+        <SourceSystem>MES</SourceSystem>
+        <SourceApplication>SALCEDA_IPG</SourceApplication>
+        <DestinationSystem>QAD</DestinationSystem>
+        <TransactionID>33d23d75b2646d7e65e86b996d284da3158243e:1535aa0ddef00c621e107faafff</TransactionID>
+        <ReturnCode>000000</ReturnCode>
+    </ServiceHeader>
+    <TimeTrackingsHeader>
+        <FrontEndDeliveryChannelName>WebServiceReq</FrontEndDeliveryChannelName>
+        <TransactionInTime>2016-03-09 04:06:45.359</TransactionInTime>
+        <TransactionOutTime>2016-03-09 04:06:48.123</TransactionOutTime>
+        <TransactionElapsedTime>2764</TransactionElapsedTime>
+        <NumberOfEAIReprocesses>1</NumberOfEAIReprocesses>
+        <EAIReprocessesIdentifierReferences>2692349</EAIReprocessesIdentifierReferences>
+        <ComponentTimeTracking>
+            <ComponentName>svcWebServiceServerReq</ComponentName>
+            <ComponentInTime>2016-03-09 04:06:45.359</ComponentInTime>
+            <ComponentOutTime>2016-03-09 04:06:45.361</ComponentOutTime>
+        </ComponentTimeTracking>
+        <ComponentTimeTracking>
+            <ComponentName>svcCommonRouting</ComponentName>
+            <ComponentInTime>2016-03-09 04:06:45.370</ComponentInTime>
+            <ComponentOutTime>2016-03-09 04:06:45.371</ComponentOutTime>
+        </ComponentTimeTracking>
+        <ComponentTimeTracking>
+            <ComponentName>svcMESInterfaces</ComponentName>
+            <ComponentInTime>2016-03-09 04:06:45.379</ComponentInTime>
+            <ComponentOutTime>2016-03-09 04:06:45.382</ComponentOutTime>
+        </ComponentTimeTracking>
+        <ComponentTimeTracking>
+            <ComponentName>svcWebServiceClientSequence</ComponentName>
+            <ComponentInTime>2016-03-09 04:06:45.453</ComponentInTime>
+            <StartInvokingTime>2016-03-09 04:06:45.458</StartInvokingTime>
+            <EndInvokingTime>2016-03-09 04:06:48.102</EndInvokingTime>
+            <ElapsedInvokingTime>2644</ElapsedInvokingTime>
+            <ComponentOutTime>2016-03-09 04:06:48.102</ComponentOutTime>
+        </ComponentTimeTracking>
+        <ComponentTimeTracking>
+            <ComponentName>svcCommonQADResponse</ComponentName>
+            <ComponentInTime>2016-03-09 04:06:48.117</ComponentInTime>
+            <ComponentOutTime>2016-03-09 04:06:48.123</ComponentOutTime>
+        </ComponentTimeTracking>
+    </TimeTrackingsHeader>
+    <RoutingInfo>
+        <FromAppReplyToID></FromAppReplyToID>
+        <TransactionPattern>BATCH/REALTIME</TransactionPattern>
+        <Sync>F</Sync>
+        <JMSMessageDestinations>queCommonRouting#queBRTTransformReq#queToWebServiceClient#queBRTTransformResp</JMSMessageDestinations>
+        <MessageSelector>
+            <MessageSelectorNames>###</MessageSelectorNames>
+            <MessageSelectorValues>CommonRouting#MESInterfaces#WebServiceClientSequence#CommonQADResponse</MessageSelectorValues>
+        </MessageSelector>
+        <CorrelationID>###</CorrelationID>
+    </RoutingInfo>
+    <BatchService>
+        <LocalDirectory>/sjcdev01/exec/ENVIRONMENTROOT/EAIDATA/Inbound/MFT</LocalDirectory>
+        <LocalFileNames></LocalFileNames>
+    </BatchService>
+    <WebService>
+        <WebServiceInbound>
+            <SOAPAction>http://jcaps.eai.visteon.com/webserviceserverreq/CockpitBackflush_SALCEDA_IPG</SOAPAction>
+            <WhereToWrite>JMS</WhereToWrite>
+        </WebServiceInbound>
+        <WebServiceOutbound>
+            <EndPointLocation>http://mfgpro.qa.visteon.com:8083/qxtendserver/services/QdocWebService</EndPointLocation>
+            <EndPointTimeoutSeconds>150</EndPointTimeoutSeconds>
+        </WebServiceOutbound>
+    </WebService>
+    <CMSFInfo>
+        <LogInfo>
+            <ComponentLogTracking>
+                <ComponentName>svcMESInterfaces</ComponentName>
+                <Attributes>
+                    <Description>Backflush Information</Description>
+                    <Attribute>
+                        <Name>MES Identifier(s)</Name>
+                        <Value>ESY_SALCEDA_02022015063855_01_00038</Value>
+                    </Attribute>
+                    <Attribute>
+                        <Name>PayLoad Information</Name>
+                        <Value>3277000B200|1|PROD|3785|02022015|B78|||999|Sum Quantity: 188.0</Value>
+                    </Attribute>
+                    <Attribute>
+                        <Name>Unique_Transaction_ID</Name>
+                        <Value>33d23d75b2646d7e65e86b996d284da3158243e:1535aa0ddef00c621e107faafff:1535aa0de050017e111137dd96a</Value>
+                    </Attribute>
+                </Attributes>
+            </ComponentLogTracking>
+        </LogInfo>
+        <WarnInfo>
+            <ComponentWarnTracking>
+                <ComponentName>svcCommonQADResponse</ComponentName>
+                <Attributes>
+                    <Description>QAD Response Message</Description>
+                    <Attribute>
+                        <Name>ReprocessContexts</Name>
+                        <Value>(0)backflush#1(emp-PROD)
+(1)backflush#1(emp-PROD) field(emp)
+(2)
+</Value>
+                    </Attribute>
+                    <Attribute>
+                        <Name>ReprocessContextDescriptions</Name>
+                        <Value>(0)ERROR: Period has been closed for entity 3785.
+(1)Error processing data. See Context for details.
+(2)Error while processing QDoc. Full transaction roll back.
+</Value>
+                    </Attribute>
+                </Attributes>
+            </ComponentWarnTracking>
+        </WarnInfo>
+        <EAIReprocess>
+            <ComponentName>svcCommonQADResponse</ComponentName>
+            <ReferenceTimeTrackingNumber></ReferenceTimeTrackingNumber>
+            <ReprocessingJMSDestination>queToWebServiceClient</ReprocessingJMSDestination>
+            <MessageSelectorTargetValue>WebServiceClientSequence</MessageSelectorTargetValue>
+            <MessageSelectorInterfaceValue></MessageSelectorInterfaceValue>
+            <ReprocessContexts>(0)backflush#1(emp-PROD)
+(1)backflush#1(emp-PROD) field(emp)
+(2)
+</ReprocessContexts>
+            <ReprocessContextDescriptions>(0)ERROR: Period has been closed for entity 3785.
+(1)Error processing data. See Context for details.
+(2)Error while processing QDoc. Full transaction roll back.
+</ReprocessContextDescriptions>
+        </EAIReprocess>
+    </CMSFInfo>
+    <Payload>
+        ##ResponsePayload##
+    </Payload>
+    <ReferencePayload>
+        <ServiceInterface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <ServiceHeader>
+                <Key>CockpitBackflush_SALCEDA_IPG</Key>
+                <SourceSystem>MES</SourceSystem>
+                <SourceApplication>SALCEDA_IPG</SourceApplication>
+                <DestinationSystem>QAD</DestinationSystem>
+                <TransactionID>33d23d75b2646d7e65e86b996d284da3158243e:1535aa0ddef00c621e107faafff</TransactionID>
+                <ReturnCode>000000</ReturnCode>
+            </ServiceHeader>
+            <TimeTrackingsHeader>
+                <FrontEndDeliveryChannelName>WebServiceReq</FrontEndDeliveryChannelName>
+                <TransactionInTime>2016-03-09 04:06:45.359</TransactionInTime>
+                <TransactionOutTime>2016-03-09 04:06:45.382</TransactionOutTime>
+                <TransactionElapsedTime>23</TransactionElapsedTime>
+                <NumberOfEAIReprocesses>1</NumberOfEAIReprocesses>
+                <EAIReprocessesIdentifierReferences>2692349</EAIReprocessesIdentifierReferences>
+                <ComponentTimeTracking>
+                    <ComponentName>svcWebServiceServerReq</ComponentName>
+                    <ComponentInTime>2016-03-09 04:06:45.359</ComponentInTime>
+                    <ComponentOutTime>2016-03-09 04:06:45.361</ComponentOutTime>
+                </ComponentTimeTracking>
+                <ComponentTimeTracking>
+                    <ComponentName>svcCommonRouting</ComponentName>
+                    <ComponentInTime>2016-03-09 04:06:45.370</ComponentInTime>
+                    <ComponentOutTime>2016-03-09 04:06:45.371</ComponentOutTime>
+                </ComponentTimeTracking>
+                <ComponentTimeTracking>
+                    <ComponentName>svcMESInterfaces</ComponentName>
+                    <ComponentInTime>2016-03-09 04:06:45.379</ComponentInTime>
+                    <ComponentOutTime>2016-03-09 04:06:45.382</ComponentOutTime>
+                </ComponentTimeTracking>
+            </TimeTrackingsHeader>
+            <RoutingInfo>
+                <FromAppReplyToID></FromAppReplyToID>
+                <TransactionPattern>BATCH/REALTIME</TransactionPattern>
+                <Sync>F</Sync>
+                <JMSMessageDestinations>queCommonRouting#queBRTTransformReq#queToWebServiceClient#queBRTTransformResp</JMSMessageDestinations>
+                <MessageSelector>
+                    <MessageSelectorNames>###</MessageSelectorNames>
+                    <MessageSelectorValues>CommonRouting#MESInterfaces#WebServiceClientSequence#CommonQADResponse</MessageSelectorValues>
+                </MessageSelector>
+                <CorrelationID>###</CorrelationID>
+            </RoutingInfo>
+            <BatchService>
+                <LocalDirectory>/sjcdev01/exec/ENVIRONMENTROOT/EAIDATA/Inbound/MFT</LocalDirectory>
+                <LocalFileNames></LocalFileNames>
+            </BatchService>
+            <WebService>
+                <WebServiceInbound>
+                    <SOAPAction>http://jcaps.eai.visteon.com/webserviceserverreq/CockpitBackflush_SALCEDA_IPG</SOAPAction>
+                    <WhereToWrite>JMS</WhereToWrite>
+                </WebServiceInbound>
+                <WebServiceOutbound>
+                    <EndPointLocation>http://mfgpro.qa.visteon.com:8083/qxtendserver/services/QdocWebService</EndPointLocation>
+                    <EndPointTimeoutSeconds>150</EndPointTimeoutSeconds>
+                </WebServiceOutbound>
+            </WebService>
+            <CMSFInfo>
+                <LogInfo>
+                    <ComponentLogTracking>
+                        <ComponentName>svcMESInterfaces</ComponentName>
+                        <Attributes>
+                            <Description>Backflush Information</Description>
+                            <Attribute>
+                                <Name>MES Identifier(s)</Name>
+                                <Value>ESY_SALCEDA_02022015063855_01_00038</Value>
+                            </Attribute>
+                            <Attribute>
+                                <Name>PayLoad Information</Name>
+                                <Value>3277000B200|1|PROD|3785|02022015|B78|||999|Sum Quantity: 188.0</Value>
+                            </Attribute>
+                            <Attribute>
+                                <Name>Unique_Transaction_ID</Name>
+                                <Value>33d23d75b2646d7e65e86b996d284da3158243e:1535aa0ddef00c621e107faafff:1535aa0de050017e111137dd96a</Value>
+                            </Attribute>
+                        </Attributes>
+                    </ComponentLogTracking>
+                </LogInfo>
+            </CMSFInfo>
+            <Payload>
+                ##RequestPayload##
+            </Payload>
+        </ServiceInterface>
+    </ReferencePayload>
+</ServiceInterface>

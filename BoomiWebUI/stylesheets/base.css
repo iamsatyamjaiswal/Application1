@@ -1,0 +1,548 @@
+﻿@charset "utf-8";
+/* CSS Document */
+
+/* ====================================== Reset ====================================== */
+html, body, abbr, address, embed, param, applet, div, caption, pre, img, h1, h2, h3, h4, h5, h6, p, ul, ol, li, dl, dt, dd, blockquote, q, cite, code, span, a, b, i, s, u, em, var, strong, small, sub, sup, kbd, dfn, ins, del, samp, form, fieldset, legend, label, input, select, textarea, article, section, header, hgroup, aside, canvas, details, figure, figcaption, footer, menu, nav, output, ruby, summery, time, mark, audio, video {
+	border: none;
+	font-size: 100%;
+	font: inherit;
+	height: auto;
+	margin: 0;
+	padding: 0;
+	vertical-align: baseline;
+}
+article, section, header, hgroup, nav, menu, figure, figcaption, aside, details, footer, object, embed {
+	display: block;
+} /*To create block element*/
+* {
+	-ms-box-sizing: border-box; /* IE */
+	-o-box-sizing: border-box; /* Opera */
+	-webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
+	-moz-box-sizing: border-box;    /* Firefox, other Gecko */
+	box-sizing: border-box;
+}
+html, body {
+	height: 100%;
+	min-height: 100%;
+}
+body {
+	background-color: #e6e7e8;
+	color: #6d6e71;
+	font: normal 75%/1.4 robotoregular, Geneva, sans-serif;
+}
+a {
+	color: #da2128;
+	cursor: pointer;
+	outline: none;
+	text-decoration: none;
+	-ms-transition: .5s all ease;
+	-moz-transition: .5s all ease;
+	-o-transition: .5s all ease;
+	-webkit-transition: .5s all ease;
+	transition: .5s all ease;
+}
+a:hover {
+	color: #ff501e;
+	text-decoration: none;
+}
+img, a img {
+	border: none;
+	text-decoration: none;
+}
+a img:hover {
+	cursor: pointer;
+	text-decoration: none;
+}
+/*a[href$='.pdf']					{display:inline-block; margin:0 .5em 0 0; padding-left:1.5em; position:relative;}
+a[href$='.pdf']:before			{background:url(../images/pdf.png?v=0.025920) no-repeat left top; content:''; height:20px; left:0; position:absolute; top:.1em; width:20px;}*/
+b, strong {
+	font-weight: bold;
+}
+sub, sup {
+	font-size: 57%;
+	line-height: 1em;
+	text-transform: inherit;
+	height: 0;
+}
+sub {
+	vertical-align: text-bottom;
+}
+sup {
+	vertical-align: text-top;
+}
+address {
+	font-style: normal;
+}
+h1, h2, h3, h4, h5, h6 {
+	color: #6d6e71;
+	font-family: robotomedium, Geneva, sans-serif;
+	font-weight: normal;
+	line-height: 1.3;
+	margin: 0 0 .5em;
+}
+h1 {
+	font-size: 250%;
+	margin: 0 0 .5em;
+}
+h2 {
+	font-size: 175%;
+	margin: 0 0 .5em;
+}
+h3 {
+	font-size: 125%;
+	margin: 0 0 .75em;
+	font-weight: bold;
+}
+h4, h5, h6 {
+	font-size: 125%;
+}
+p {
+	margin: 0 0 1em;
+}
+p:last-child {
+	margin: 0;
+}
+ul, ol {
+	margin: 1em 0 1em 2.5em;
+}
+ul ul, ol ol, ul ol, ol ul {
+	margin: 0 0 0 1.5em;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+	font: inherit;
+}
+table th, table td {
+	padding: .5em .5em .5em 0;
+	font-weight: normal;
+}
+/*start font css*/
+
+@font-face {
+	font-family: 'web_symbolsregular';
+	src: url("../fonts/websymbols-regular-webfont.eot");
+	src: url("../fonts/websymbols-regular-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/websymbols-regular-webfont.woff") format("woff"), url("../fonts/websymbols-regular-webfont.ttf") format("truetype"), url("../fonts/websymbols-regular-webfont.svg#web_symbolsregular") format("svg");
+	font-weight: normal;
+	font-style: normal
+}
+@font-face {
+	font-family: 'roboto_condensedbold';
+	src: url("../fonts/RobotoCondensed-Bold-webfont.eot");
+	src: url("../fonts/RobotoCondensed-Bold-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/RobotoCondensed-Bold-webfont.woff") format("woff"), url("../fonts/RobotoCondensed-Bold-webfont.ttf") format("truetype"), url("../fonts/RobotoCondensed-Bold-webfont.svg#roboto_condensedbold") format("svg");
+	font-weight: normal;
+	font-style: normal
+}
+@font-face {
+	font-family: 'robotobold';
+	src: url("../fonts/Roboto-Bold-webfont.eot");
+	src: url("../fonts/Roboto-Bold-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/Roboto-Bold-webfont.woff") format("woff"), url("../fonts/Roboto-Bold-webfont.ttf") format("truetype"), url("../fonts/Roboto-Bold-webfont.svg#robotobold") format("svg");
+	font-weight: normal;
+	font-style: normal
+}
+@font-face {
+	font-family: robotoregular;
+	src: url(../fonts/Roboto-Regular-webfont.eot);
+	src: url(../fonts/Roboto-Regular-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Regular-webfont.woff) format('woff'), url(../fonts/Roboto-Regular-webfont.ttf) format('truetype'), url(../fonts/Roboto-Regular-webfont.svg#robotoregular) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotoblack;
+	src: url(../fonts/Roboto-Black-webfont.eot);
+	src: url(../fonts/Roboto-Black-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Black-webfont.woff) format('woff'), url(../fonts/Roboto-Black-webfont.ttf) format('truetype'), url(../fonts/Roboto-Black-webfont.svg#robotoblack) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotoblack_italic;
+	src: url(../fonts/Roboto-BlackItalic-webfont.eot);
+	src: url(../fonts/Roboto-BlackItalic-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-BlackItalic-webfont.woff) format('woff'), url(../fonts/Roboto-BlackItalic-webfont.ttf) format('truetype'), url(../fonts/Roboto-BlackItalic-webfont.svg#robotoblack_italic) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotobold;
+	src: url(../fonts/Roboto-Bold-webfont.eot);
+	src: url(../fonts/Roboto-Bold-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Bold-webfont.woff) format('woff'), url(../fonts/Roboto-Bold-webfont.ttf) format('truetype'), url(../fonts/Roboto-Bold-webfont.svg#robotobold) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotoitalic;
+	src: url(../fonts/Roboto-Italic-webfont.eot);
+	src: url(../fonts/Roboto-Italic-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Italic-webfont.woff) format('woff'), url(../fonts/Roboto-Italic-webfont.ttf) format('truetype'), url(../fonts/Roboto-Italic-webfont.svg#robotoitalic) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotolight;
+	src: url(../fonts/Roboto-Light-webfont.eot);
+	src: url(../fonts/Roboto-Light-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Light-webfont.woff) format('woff'), url(../fonts/Roboto-Light-webfont.ttf) format('truetype'), url(../fonts/Roboto-Light-webfont.svg#robotolight) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotolight_italic;
+	src: url(../fonts/Roboto-LightItalic-webfont.eot);
+	src: url(../fonts/Roboto-LightItalic-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-LightItalic-webfont.woff) format('woff'), url(../fonts/Roboto-LightItalic-webfont.ttf) format('truetype'), url(../fonts/Roboto-LightItalic-webfont.svg#robotolight_italic) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotomedium;
+	src: url(../fonts/Roboto-Medium-webfont.eot);
+	src: url(../fonts/Roboto-Medium-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Medium-webfont.woff) format('woff'), url(../fonts/Roboto-Medium-webfont.ttf) format('truetype'), url(../fonts/Roboto-Medium-webfont.svg#robotomedium) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotomedium_italic;
+	src: url(../fonts/Roboto-MediumItalic-webfont.eot);
+	src: url(../fonts/Roboto-MediumItalic-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-MediumItalic-webfont.woff) format('woff'), url(../fonts/Roboto-MediumItalic-webfont.ttf) format('truetype'), url(../fonts/Roboto-MediumItalic-webfont.svg#robotomedium_italic) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotothin;
+	src: url(../fonts/Roboto-Thin-webfont.eot);
+	src: url(../fonts/Roboto-Thin-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-Thin-webfont.woff) format('woff'), url(../fonts/Roboto-Thin-webfont.ttf) format('truetype'), url(../fonts/Roboto-Thin-webfont.svg#robotothin) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+@font-face {
+	font-family: robotothin_italic;
+	src: url(../fonts/Roboto-ThinItalic-webfont.eot);
+	src: url(../fonts/Roboto-ThinItalic-webfont.eot?#iefix) format('embedded-opentype'), url(../fonts/Roboto-ThinItalic-webfont.woff) format('woff'), url(../fonts/Roboto-ThinItalic-webfont.ttf) format('truetype'), url(../fonts/Roboto-ThinItalic-webfont.svg#robotothin_italic) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+/*end font css*/
+
+
+
+.table {
+    background-color: #fff;
+    font-weight: normal;
+    color: #6d6e71; /*box-shadow:2px 2px 5px rgba(0, 0, 0, .2);*/
+    margin: 0;
+    /*border: 1px solid #d2d3d5;*/
+    max-width: 100%;
+}
+.table th {
+	font-family: robotomedium;
+	font-size: 14px
+}
+.table th, .table td {
+	padding: .5em;
+}
+    .table tr:nth-of-type(even) td {
+        background-color: #FFF;
+        color: #414042;
+        font-weight: normal;
+    }
+    .table tr:nth-of-type(odd) td {
+        background-color: #f6f6f6;
+        color: #414042;
+        font-weight: normal;
+    }
+.tables {
+	background-color: #FFF;
+	font-weight: normal;
+	color: #6d6e71; /*box-shadow:2px 2px 5px rgba(0, 0, 0, .2);*/
+	margin: 1em 0;
+	border: 1px solid #d2d3d5;
+	max-width: 100%;
+}
+.tables th, .tables td {
+	padding: .25em .35em;
+	font-weight: normal;
+	font-size: 11px;
+}
+.tables tr .white {
+	background-color: #FFF;
+	font-weight: normal;
+}
+.tables tr .orange {
+	background-color: #fff1e2;
+	font-weight: normal;
+}
+.tables tr .green {
+	background-color: #e7e8e9;
+	font-weight: normal;
+}
+.tables tr .dark-orange {
+	background-color: #fed2b0;
+	font-weight: normal;
+}
+form {
+	display: inline;
+}
+fieldset {
+	border: none;
+}
+legend {
+	display: none;
+}
+input[type='text'], input[type='email'], input[type='number'], input[type='password'], input[type='tel'], input[type='search'], textarea {
+	-webkit-appearance: none;
+}
+input[type='text'], input[type='email'], input[type='number'], input[type='password'], input[type='tel'], input[type='search'], textarea, select {
+	border: 1px solid #d1d3d4;
+	font: normal 91.6667%/1.4 robotomedium, Geneva, sans-serif;
+	height: auto;
+	outline: none;
+	padding: .45em .5em .4em .5em;
+	width: 100%;
+	-moz-border-radius: .35em; /*For FF 3.6*/
+	-ms-border-radius: .35em;
+	-o-border-radius: .35em;
+	-webkit-border-radius: .35em;
+	border-radius: .35em;
+	-ms-box-sizing: border-box; /* IE */
+	-o-box-sizing: border-box; /* Opera */
+	-webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
+	-moz-box-sizing: border-box;    /* Firefox, other Gecko */
+	box-sizing: border-box;         /* Opera/IE 8+ */
+	-ms-transition: .5s all ease;
+	-moz-transition: .5s all ease;
+	-o-transition: .5s all ease;
+	-webkit-transition: .5s all ease;
+	transition: .5s all ease;
+	color: #939598;
+}
+textarea {
+	resize: none;
+}
+select optgroup {
+	color: #939598;
+}
+input[type='text']:focus, input[type='email']:focus, input[type='password']:focus, input[type='number']:focus, input[type='tel']:focus, textarea:focus {
+	background-color: #fff;
+	border-color: #b1b3b6;
+	color: #6d6e71; /*-moz-box-shadow:0 0 5px rgba(0, 0, 0, .2); /*For FF 3.6*/ /*-ms-box-shadow:0 0 5px rgba(0, 0, 0, .2); -o-box-shadow:0 0 5px rgba(0, 0, 0, .2); -webkit-box-shadow:0 0 5px rgba(0, 0, 0, .2); box-shadow:0 0 5px rgba(0, 0, 0, .2);*/
+}
+input[type='file'] {
+	background-color: #f0f0f0;
+}
+input[type=file], /* FF, IE7+, chrome (except button) */ input[type=file]::-webkit-file-upload-button { /* chromes and blink button */
+ cursor: pointer !important;
+}
+
+::-webkit-file-upload-button {
+ cursor: pointer;
+}
+input[type='submit'], input[type='button'], button {
+	font: normal 100%/1.5 robotomedium, Geneva, sans-serif;
+	outline: none;
+}
+input[type='submit'], input[type='button'], .default-btn, .common-btn, .red-btn {
+	border: none;
+	border-radius: 5px;
+	color: #FFF;
+	cursor: pointer;
+	font: normal 14px/20px robotomedium, Geneva, sans-serif;
+	outline: none;
+	margin: 0;
+	padding: 7px 15px;
+	text-transform: none;
+	-ms-transition: .5s all ease;
+	-moz-transition: .5s all ease;
+	-o-transition: .5s all ease;
+	-webkit-transition: .5s all ease;
+	transition: .5s all ease;
+}
+.default-btn {
+	background: #939598;
+	color: #fff
+}
+.default-btn:hover {
+	background: #ff501e
+}
+.common-btn {
+	background: #00b8a5
+}
+.common-btn:hover {
+	background: #008678
+}
+.red-btn {
+	background: #da2128
+}
+.red-btn:hover {
+	background: #c3161d
+}
+.form-control {
+	box-shadow: none
+}
+.form-control:focus {
+	box-shadow: none
+}
+.form-control {
+	display: block;
+	width: 100%;
+	height: 34px;
+	padding: 6px 12px;
+	font-size: 14px;
+	line-height: 1.42857143;
+	color: #555;
+	background-color: #fff;
+	background-image: none;
+	border: 1px solid #d2d6de;
+	border-radius: 5px;
+	/* -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+    box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);*/
+	-webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s;
+	-o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+	transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+.form-control:focus {
+	border-color: #BCBCBC;
+	-moz-box-shadow: 0 0 5px rgba(0, 0, 0, .2); /*For FF 3.6*/
+	-ms-box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+	-o-box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+	-webkit-box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+	box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+}
+.control-label {
+	display: block;
+	font-size: 13px;
+	color: #404142;
+	margin-bottom: 3px;
+	font-family: robotomedium;
+}
+.form-group.has-success label {
+	color: #00a65a;
+}
+.form-group.has-success .form-control, .form-group.has-success .input-group-addon {
+	border-color: #00a65a;
+	box-shadow: none;
+}
+.form-group.has-success .help-block {
+	color: #00a65a;
+}
+.form-group.has-warning label {
+	color: #f39c12;
+}
+.form-group.has-warning .form-control, .form-group.has-warning .input-group-addon {
+	border-color: #f39c12;
+	box-shadow: none;
+}
+.form-group.has-warning .help-block {
+	color: #f39c12;
+}
+.form-group.has-error label {
+	color: #dd4b39;
+}
+.form-group.has-error .form-control, .form-group.has-error .input-group-addon {
+	border-color: #dd4b39;
+	box-shadow: none;
+}
+.form-group.has-error .help-block {
+	color: #dd4b39;
+}
+
+input[type="password"]:focus, input[type="text"]:focus, select:focus, textarea:focus {
+	border-color: #d1d3d4;
+}
+input[type="password"]:hover, input[type="text"]:hover, input[type="file"]:hover, textarea:hover {
+	border-color: #D1D3D4;
+}
+input.common-btn				/*{background-color:#d1d3d4; color:#6d6e71;}*/ {
+	background-color: #d1d3d4;
+	-mx-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	color: #6d6e71;
+	min-width: 24px !important;
+	width: auto !important;
+}
+input.common-btn:hover {
+	background-color: #ff501e;
+	color: #fff;
+	border: 1px solid #ff501e;
+}
+@font-face {
+	font-family: 'web_symbolsregular';
+	src: url('../fonts/websymbols-regular-webfont.eot');
+	src: url('../fonts/websymbols-regular-webfont.eot?#iefix') format('embedded-opentype'),  url('../fonts/websymbols-regular-webfont.woff') format('woff'),  url('../fonts/websymbols-regular-webfont.ttf') format('truetype'),  url('../fonts/websymbols-regular-webfont.svg#web_symbolsregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+.grey-graphic {
+	fill: #939598;
+}
+.red-graphic {
+	fill: #da2128;
+}
+.aqua-graphic {
+	fill: #00B8A5;
+}
+/* ====================================== Misc ====================================== */
+.clearfix {
+	clear: both;
+	float: none;
+}
+.clearfix:after, div:after, .box-body:after {
+	background: none;
+	border: none;
+	content: '';
+	clear: both;
+	display: block;
+	float: none;
+	font-size: 0;
+	height: 0;
+	line-height: 0;
+	margin: 0;
+	padding: 0;
+	visibility: hidden;
+	width: 100%;
+} /*To add new line after them which will solve the problem of clearing floats*/
+.box {
+	position: relative;
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	-ms-border-radius: 5px;
+	-o-border-radius: 5px;
+	border-radius: 5px;
+	-moz-background-clip: padding;
+	-webkit-background-clip: padding-box;
+	-ms-background-clip: padding-box;
+	-o-background-clip: padding-box;
+	background-clip: padding-box;
+	background: #ffffff;
+	width: 100%;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+	margin-bottom: 25px;
+	border: none;
+}
+.box-header {
+	color: #444;
+	display: block;
+	padding: 10px;
+	position: relative;
+}
+.box-header h1 {
+	font-size: 18px;
+	font-family: robotoregular
+}
+.box-body {
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 3px;
+	border-bottom-left-radius: 3px;
+	padding: 0px;
+	display: block;
+}
+.box-body .inner-content {
+	padding: 15px !important;
+	position: relative;
+}
+.box-body .upload-file-scope {
+	background: #f6f6f6;
+	border-top: 1px solid #dcddde;
+	border-bottom: 1px solid #dcddde;
+	margin-bottom: 15px;
+	padding: 20px 10px 10px 10px;
+}

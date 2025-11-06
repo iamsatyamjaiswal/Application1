@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28803.202
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoomiWebUI", "BoomiWebUI\BoomiWebUI.csproj", "{5EEAE2B7-3622-4538-85D0-32A7802A04AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoomiWebUI.BusinessLogics", "BoomiWebUI.BusinessLogics\BoomiWebUI.BusinessLogics.csproj", "{C19486A0-866E-4A7D-85B2-0D452073FF7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoomiWebUI.DataObject", "BoomiWebUI.DataObject\BoomiWebUI.DataObject.csproj", "{12704713-A351-4E11-A69C-6BA73D753B3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoomiWebUI.Infrastructure", "BoomiWebUI.Infrastructure\BoomiWebUI.Infrastructure.csproj", "{65725D34-6BC5-44BE-95B4-78243BD2097B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoomiWebUI.Models", "BoomiWebUI.Models\BoomiWebUI.Models.csproj", "{CD332F7F-3AB1-49BC-ABBD-BEEFA719B443}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoomiWebUI.Services", "BoomiWebUI.Services\BoomiWebUI.Services.csproj", "{6935F3C1-7F86-4568-B4E9-2FD41507A841}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5EEAE2B7-3622-4538-85D0-32A7802A04AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EEAE2B7-3622-4538-85D0-32A7802A04AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EEAE2B7-3622-4538-85D0-32A7802A04AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EEAE2B7-3622-4538-85D0-32A7802A04AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C19486A0-866E-4A7D-85B2-0D452073FF7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C19486A0-866E-4A7D-85B2-0D452073FF7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C19486A0-866E-4A7D-85B2-0D452073FF7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C19486A0-866E-4A7D-85B2-0D452073FF7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12704713-A351-4E11-A69C-6BA73D753B3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12704713-A351-4E11-A69C-6BA73D753B3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12704713-A351-4E11-A69C-6BA73D753B3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12704713-A351-4E11-A69C-6BA73D753B3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65725D34-6BC5-44BE-95B4-78243BD2097B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65725D34-6BC5-44BE-95B4-78243BD2097B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65725D34-6BC5-44BE-95B4-78243BD2097B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65725D34-6BC5-44BE-95B4-78243BD2097B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD332F7F-3AB1-49BC-ABBD-BEEFA719B443}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD332F7F-3AB1-49BC-ABBD-BEEFA719B443}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD332F7F-3AB1-49BC-ABBD-BEEFA719B443}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD332F7F-3AB1-49BC-ABBD-BEEFA719B443}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6935F3C1-7F86-4568-B4E9-2FD41507A841}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6935F3C1-7F86-4568-B4E9-2FD41507A841}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6935F3C1-7F86-4568-B4E9-2FD41507A841}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6935F3C1-7F86-4568-B4E9-2FD41507A841}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {654B44B6-928C-4FC9-A692-8F6D133D6E06}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 7
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://tfsci.mindeservices.com:8080/tfs/defaultcollection
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = BoomiWebUI\\BoomiWebUI.csproj
+		SccProjectName1 = BoomiWebUI
+		SccLocalPath1 = BoomiWebUI
+		SccProjectUniqueName2 = BoomiWebUI.BusinessLogics\\BoomiWebUI.BusinessLogics.csproj
+		SccProjectName2 = BoomiWebUI.BusinessLogics
+		SccLocalPath2 = BoomiWebUI.BusinessLogics
+		SccProjectUniqueName3 = BoomiWebUI.DataObject\\BoomiWebUI.DataObject.csproj
+		SccProjectName3 = BoomiWebUI.DataObject
+		SccLocalPath3 = BoomiWebUI.DataObject
+		SccProjectUniqueName4 = BoomiWebUI.Infrastructure\\BoomiWebUI.Infrastructure.csproj
+		SccProjectName4 = BoomiWebUI.Infrastructure
+		SccLocalPath4 = BoomiWebUI.Infrastructure
+		SccProjectUniqueName5 = BoomiWebUI.Models\\BoomiWebUI.Models.csproj
+		SccProjectName5 = BoomiWebUI.Models
+		SccLocalPath5 = BoomiWebUI.Models
+		SccProjectUniqueName6 = BoomiWebUI.Services\\BoomiWebUI.Services.csproj
+		SccProjectName6 = BoomiWebUI.Services
+		SccLocalPath6 = BoomiWebUI.Services
+	EndGlobalSection
+EndGlobal

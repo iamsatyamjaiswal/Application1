@@ -1,0 +1,5 @@
+2024-08-05 10:40:51,895 [13] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Index Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2024-08-05 10:43:18,197 [19] ERROR BoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Reprocess Action : GetProject Clent IP : 127.0.0.1 ORA-03113: end-of-file on communication channel
+Process ID: 20582
+Session ID: 143 Serial number: 19091  Code:-2147467259

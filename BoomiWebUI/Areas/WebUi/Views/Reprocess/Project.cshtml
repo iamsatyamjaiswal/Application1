@@ -1,0 +1,53 @@
+﻿
+@model List<BoomiWebUI.Models.CMSFRUN_EAI_REPROCESS_LOG>
+
+<table class='table table-striped' id="tblProject">
+    @if (Model != null && Model.Count > 0)
+    {
+        <thead>
+            <tr>
+                <th></th>
+                <th>PROJECT</th>
+                <th>KEY</th>
+                <th>IDENTIFIER</th>
+                <th>REPROCESS_CONTEXTS</th>
+                <th>REPROCESS_CONTEXT_DESC</th>
+                <th>CREATE_DATE_TIME</th>
+                <th>REQUIRED_ACTION</th>
+                <th>TAKEN_ACTION_STATUS</th>
+                <th>TAKEN_ACTION_DATE_TIME</th>
+                <th>REPROCESSED_BY</th>
+                @*<th>REPROCESS_REQ_MSG</th>*@
+            </tr>
+        </thead>
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        <input type="checkbox" id="chk_@item.IDENTIFIER" />
+                    </td>
+                    <td>@item.Project</td>
+                    <td>@item.KEY</td>
+                    <td>@item.IDENTIFIER </td>
+                    <td>@item.REPROCESS_CONTEXTS </td>
+                    <td>@item.REPROCESS_CONTEXT_DESCRIPTIONS </td>
+                    <td>@item.CREATE_DATE_TIME </td>
+                    <td>@item.REQUIRED_ACTION </td>
+                    <td>@item.TAKEN_ACTION_STATUS </td>
+                    <td>@item.TAKEN_ACTION_DATE_TIME </td>
+                    <td>@item.REPROCESSED_BY </td>
+                    @*<td>@item.REPROCESS_REQUEST_MESSAGE </td>*@
+                </tr>
+            }
+        </tbody>
+    }
+    else
+    {
+        <tr>
+            <td style="color:red;font-weight:600">No record found</td>
+        </tr>
+    }
+
+</table>

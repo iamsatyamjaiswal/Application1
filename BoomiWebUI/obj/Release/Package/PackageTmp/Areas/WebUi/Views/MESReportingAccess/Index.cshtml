@@ -1,0 +1,522 @@
+﻿@*@model IEnumerable<BoomiWebUI.Models.CDSFields>*@
+@model BoomiWebUI.Models.MesReportingAccess
+@{
+    ViewBag.Title = "MES Reporting";
+    Layout = "~/Areas/WebUi/Views/Shared/_Layout.cshtml";
+}
+<script src="~/Scripts/UserScript/MESReportingAccess.js"></script>
+<style>
+    #modal {
+    }
+
+        #modal .modal-dialog {
+            width: 500px;
+            position: fixed;
+            margin: auto;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            height: 260px;
+        }
+
+            #modal .modal-dialog .modal-body {
+                height: 140px;
+            }
+
+            #modal .modal-dialog .modal-footer {
+                padding: 5px
+            }
+
+    #errmodal {
+    }
+
+        #errmodal .modal-dialog {
+            width: 500px;
+            position: fixed;
+            margin: auto;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            height: 260px;
+        }
+
+            #errmodal .modal-dialog .modal-body {
+                height: 140px;
+            }
+
+            #errmodal .modal-dialog .modal-footer {
+                padding: 5px
+            }
+</style>
+<div>
+    <!--start page content -->
+    <div class="page-content-scope">
+        <div class="new-user-container-body">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="box-body input-label-align">
+
+
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-sm-12">
+                                <div class="box-body">
+                                    <div class="row search-panel" style="padding-right:0px;">
+                                        <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12">
+                                            <!--siteNameSection start-->
+                                            <div class="eSiteName ">
+                                                <div class="form-group">
+                                                    <label for="select-company" class="control-label">CDSID</label>
+                                                    <input type="text" class="form-control" id="txtCDSID" tabindex="0">
+                                                </div>
+                                            </div>
+                                            <!--siteNameSection end-->
+                                        </div>
+                                        <div class="col-lg-2">
+                                            <!-- search button -->
+                                            <button class="btn search-button" onclick="NewFunction()" id="btnSearch">Search</button>
+                                            <!-- search button end -->
+                                        </div>
+                                        <div class="col-lg-2">
+                                            <!-- search button -->
+                                            <!-- search button end -->
+                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-xs-12" style="font-size:4px">
+                                <div class="checklist-wrap col-xs-12" id="dvMasterinterface">
+
+
+                                </div>
+                            </div>
+                            <div class="col-xs-12" style="text-align:center">
+                                <button class="btn btn-danger" style="margin: 0 5px;width: 100px" id="btnSubmit" onclick="OnSubmit(false)">Submit</button>
+                                <button class="btn btn-grey" id="btnReset" style="margin: 0 5px;width: 100px">Reset</button>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div id="dvSearchAD">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="overlay-wrap" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background: rgba(0,0,0,0.8);z-index:99;display:none;" id="dvOverlay">
+        <span style="position:fixed;top:0;right:0;bottom:0;left:0;margin:auto auto;width:150px;height:42px;color:#fff;text-align:center;font-size:14px">Please Wait...</span>
+    </div>
+    <!--end page content -->
+
+</div>
+<div id="modal" class="modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+
+                <i class='success-icon'>
+                    <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' x='0px' y='0px' viewBox='0 2 98 98' style='enable-background:new 0 2 98 98;' xml:space='preserve' width='64' height='64'>
+                    <style type='text/css'>
+                        .st0 {
+                            fill: url(#SVGID_1_);
+                        }
+
+                        .st1 {
+                            fill: url(#SVGID_2_);
+                        }
+</style>
+                    <linearGradient id='SVGID_1_' gradientUnits='userSpaceOnUse' x1='49.1193' y1='15.25' x2='49.1193' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st0' d='M63.2,40.7L44.1,58.9L35,49.5c-1.2-1.2-3.1-1.2-4.2-0.1c-1.2,1.2-1.2,3.1-0.1,4.2l11.2,11.5   c0.6,0.6,1.4,0.9,2.1,0.9s1.5-0.3,2.1-0.8L67.4,45c1.2-1.1,1.3-3,0.1-4.2S64.4,39.6,63.2,40.7z' /><linearGradient id='SVGID_2_' gradientUnits='userSpaceOnUse' x1='49' y1='15.25' x2='49' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st1' d='M49,16c-20.4,0-37,16.6-37,37s16.6,37,37,37s37-16.6,37-37S69.4,16,49,16z M49,84c-17.1,0-31-13.9-31-31   s13.9-31,31-31s31,13.9,31,31S66.1,84,49,84z' />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </svg>
+                </i>
+                <p>Interface Assignment has been set.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-dismiss="modal">Ok</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="errmodal" class="modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <i class='error-icon'>
+                    <svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' x='0px' y='0px' width='64px' height='64px' viewBox='0 0 16 16' enable-background='new 0 0 16 16' xml:space='preserve'><path fill='#DA2128' d='M8,0C3.589,0,0,3.589,0,8s3.589,8,8,8s8-3.589,8-8S12.411,0,8,0L8,0z M8,15.001c-3.86,0-7-3.141-7-7.001c0-3.86,3.14-7,7-7c3.86,0,7,3.14,7,7C15,11.86,11.86,15.001,8,15.001L8,15.001z M8,15.201' /><g><path fill='#DA2128' d='M7.969,4.654c-0.357,0-0.646,0.29-0.646,0.646v3.815c0,0.356,0.289,0.646,0.646,0.646s0.646-0.29,0.646-0.646V5.3C8.615,4.944,8.326,4.654,7.969,4.654z' /></g><path fill='#DA2128' d='M8.426,10.691c-0.12-0.12-0.287-0.189-0.457-0.189c-0.169,0-0.337,0.069-0.457,0.189s-0.189,0.286-0.189,0.457c0,0.17,0.069,0.336,0.189,0.457s0.288,0.188,0.457,0.188c0.17,0,0.337-0.067,0.457-0.188s0.189-0.287,0.189-0.457C8.615,10.978,8.546,10.812,8.426,10.691z' />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <style type='text/css'>
+                        .st0 {
+                            fill: url(#SVGID_1_);
+                        }
+
+                        .st1 {
+                            fill: url(#SVGID_2_);
+                        }
+</style>
+                    <linearGradient id='SVGID_1_' gradientUnits='userSpaceOnUse' x1='49.1193' y1='15.25' x2='49.1193' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st0' d='M63.2,40.7L44.1,58.9L35,49.5c-1.2-1.2-3.1-1.2-4.2-0.1c-1.2,1.2-1.2,3.1-0.1,4.2l11.2,11.5   c0.6,0.6,1.4,0.9,2.1,0.9s1.5-0.3,2.1-0.8L67.4,45c1.2-1.1,1.3-3,0.1-4.2S64.4,39.6,63.2,40.7z' /><linearGradient id='SVGID_2_' gradientUnits='userSpaceOnUse' x1='49' y1='15.25' x2='49' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st1' d='M49,16c-20.4,0-37,16.6-37,37s16.6,37,37,37s37-16.6,37-37S69.4,16,49,16z M49,84c-17.1,0-31-13.9-31-31   s13.9-31,31-31s31,13.9,31,31S66.1,84,49,84z' />
+                       <!--end page content -->
+    @* Loader Div *@
+<div class="overlay-wrap" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background: rgba(0,0,0,0.8);z-index:99;display:none;" id="dvOverlay">
+                    <span style="position:fixed;top:0;right:0;bottom:0;left:0;margin:auto auto;width:150px;height:42px;color:#fff;text-align:center;font-size:14px">Please Wait...</span>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </svg>
+                </i>
+                <p id="errorMessage">Please select at least one interface </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-dismiss="modal">Ok</button>
+            </div>
+        </div>
+    </div>
+</div>
+@*<div id="Confirmmodal" class="modal" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body text-center">
+
+                    <i class='success-icon'>
+                        <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' x='0px' y='0px' viewBox='0 2 98 98' style='enable-background:new 0 2 98 98;' xml:space='preserve' width='64' height='64'>
+                        <style type='text/css'>
+                            .st0 {
+                                fill: url(#SVGID_1_);
+                            }
+
+                            .st1 {
+                                fill: url(#SVGID_2_);
+                            }
+    </style>
+                        <linearGradient id='SVGID_1_' gradientUnits='userSpaceOnUse' x1='49.1193' y1='15.25' x2='49.1193' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st0' d='M63.2,40.7L44.1,58.9L35,49.5c-1.2-1.2-3.1-1.2-4.2-0.1c-1.2,1.2-1.2,3.1-0.1,4.2l11.2,11.5   c0.6,0.6,1.4,0.9,2.1,0.9s1.5-0.3,2.1-0.8L67.4,45c1.2-1.1,1.3-3,0.1-4.2S64.4,39.6,63.2,40.7z' /><linearGradient id='SVGID_2_' gradientUnits='userSpaceOnUse' x1='49' y1='15.25' x2='49' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st1' d='M49,16c-20.4,0-37,16.6-37,37s16.6,37,37,37s37-16.6,37-37S69.4,16,49,16z M49,84c-17.1,0-31-13.9-31-31   s13.9-31,31-31s31,13.9,31,31S66.1,84,49,84z' />
+
+                        </svg>
+                    </i>
+                    <p>Are you sure.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-danger" onclick="OnSubmit(true)" data-dismiss="modal">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </div>*@
+@*<div class="text-center" style="padding-bottom: 10px">
+        <button type="button" class="btn btn-sm btn-danger wi-100" onclick="OnSubmit(true)">Confirm</button>
+        <button type="button" id="deleteModalCloseBtn" class="btn btn-sm btn-default wi-100" data-dismiss="modal">Cancel</button>
+    </div>*@
+@*<div id="Confirmmodal" data-backdrop="false" data-keyboard="false" class="small-modal modal fade" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body modal-body-padding-close ">
+                    <div id="errorMessage" style="display:block">
+                        <div class="col-xs-12 text-center">
+                            <br />
+                            <i class='warning - icon'><svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' x='0px' y='0px' width='64px' height='64px' viewBox='0 0 16 16' enable-background='new 0 0 16 16' xml:space='preserve'><g><path fill='#FFDA44' d='M15.724,11.935c-0.002-0.003-0.003-0.006-0.006-0.009L9.759,1.977c-0.001,0-0.002-0.002-0.002-0.003c-0.285-0.469-0.735-0.799-1.268-0.93c-0.532-0.13-1.084-0.045-1.553,0.239c-0.281,0.171-0.52,0.41-0.691,0.691c0,0.001-0.001,0.002-0.001,0.003l-5.96,9.949c-0.001,0.003-0.003,0.006-0.005,0.009c-0.275,0.476-0.348,1.028-0.206,1.559c0.142,0.529,0.481,0.974,0.956,1.247c0.306,0.176,0.652,0.271,1.005,0.275c0.002,0,0.005,0,0.007,0h11.92c0.002,0,0.005,0,0.007,0c1.132-0.013,2.043-0.944,2.03-2.076C15.994,12.587,15.899,12.24,15.724,11.935z M13.957,13.723H2.045c-0.129-0.002-0.257-0.037-0.37-0.102c-0.176-0.103-0.302-0.267-0.354-0.462c-0.053-0.195-0.026-0.398,0.074-0.574l5.956-9.942c0.063-0.104,0.151-0.191,0.255-0.254c0.173-0.106,0.378-0.137,0.576-0.089C8.378,2.347,8.545,2.47,8.65,2.643l5.957,9.942c0.063,0.113,0.097,0.24,0.099,0.369C14.711,13.372,14.375,13.717,13.957,13.723z' /></g><g><path fill='#FFDA44' d='M7.969,5.654c-0.357,0-0.646,0.29-0.646,0.646v2.815c0,0.356,0.289,0.646,0.646,0.646s0.646-0.29,0.646-0.646V6.3C8.615,5.944,8.326,5.654,7.969,5.654z' /></g><path fill='#FFDA44' d='M8.426,10.691c-0.12-0.12-0.287-0.189-0.457-0.189c-0.169,0-0.337,0.069-0.457,0.189s-0.189,0.286-0.189,0.457c0,0.17,0.069,0.336,0.189,0.457s0.288,0.188,0.457,0.188c0.17,0,0.337-0.067,0.457-0.188s0.189-0.287,0.189-0.457C8.615,10.978,8.546,10.812,8.426,10.691z' /></svg></i>
+                            <div class="row">
+                                <p id="warnMsg"></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="successMessage" style="display:block">
+                        <div class="col-xs-12 text-center">
+                            <br />
+                            <i class='success-icon'>
+                                <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' x='0px' y='0px' viewBox='0 2 98 98' style='enable-background: new 0 2 98 98;' xml:space='preserve' width='64' height='64'>
+                                <style type='text/css'>
+                                    .st0 {
+                                        fill: url(#SVGID_1_);
+                                    }
+
+                                    .st1 {
+                                        fill: url(#SVGID_2_);
+                                    }
+    </style>
+                                <g><linearGradient id='SVGID_1_' gradientUnits='userSpaceOnUse' x1='49.1193' y1='15.25' x2='49.1193' y2='94.6139'><stop offset='0' style='stop-color: #FFDA44' /><stop offset='1' style='stop-color: #FFDA44' /></linearGradient><path class='st0' d='M63.2,40.7L44.1,58.9L35,49.5c-1.2-1.2-3.1-1.2-4.2-0.1c-1.2,1.2-1.2,3.1-0.1,4.2l11.2,11.5   c0.6,0.6,1.4,0.9,2.1,0.9s1.5-0.3,2.1-0.8L67.4,45c1.2-1.1,1.3-3,0.1-4.2S64.4,39.6,63.2,40.7z' /><linearGradient id='SVGID_2_' gradientUnits='userSpaceOnUse' x1='49' y1='15.25' x2='49' y2='94.6139'><stop offset='0' style='        stop-color: #FFDA44' /><stop offset='1' style='        stop-color: #FFDA44' /></linearGradient><path class='st1' d='M49,16c-20.4,0-37,16.6-37,37s16.6,37,37,37s37-16.6,37-37S69.4,16,49,16z M49,84c-17.1,0-31-13.9-31-31   s13.9-31,31-31s31,13.9,31,31S66.1,84,49,84z' /></g></svg>
+                            </i>
+                            <div class="row">
+                                <p id="Are you sure delete CDSID"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center" style="padding-bottom: 10px">
+                    <button type="button" class="btn btn-sm btn-default wi-100" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-danger" onclick="OnSubmit(true)"data-dismiss="modal">Confirm</button>
+                    <button type="button" class="btn btn-danger" data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-danger" onclick="OnSubmit(true)" data-dismiss="modal">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </div>*@
+<div id="Confirmmodal" data-backdrop="false" class="small-modal modal fade" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-body modal-body-padding-close">
+                <div class="col-xs-12 text-center">
+                    <i class="delete-noti-icon">
+                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="32px" height="32px" viewBox="0 0 511.999 511.999" style="enable-background:new 0 0 511.999 511.999;" xml:space="preserve">
+                        <path fill='#FFDA44' d="M504.251,399.55L305.495,55.296C295.164,37.402,276.66,26.72,255.999,26.72s-39.165,10.683-49.496,28.576L7.748,399.55
+								c-10.331,17.894-10.331,39.259,0,57.153c10.331,17.893,28.834,28.576,49.496,28.576h397.511c20.661,0,39.165-10.683,49.496-28.576
+								C514.581,438.809,514.581,417.444,504.251,399.55z M478.251,441.691c-4.905,8.494-13.688,13.565-23.496,13.565H57.244
+								c-9.808,0-18.592-5.071-23.496-13.565c-4.904-8.494-4.904-18.637,0-27.131L232.503,70.306
+								c4.905-8.494,13.688-13.565,23.496-13.565c9.808,0,18.592,5.071,23.496,13.565L478.251,414.56
+								C483.155,423.054,483.155,433.197,478.251,441.691z" />
+
+
+
+                        <path d="M255.999,355.183c-11.036,0-20.015,8.979-20.015,20.015c0,11.036,8.979,20.015,20.015,20.015
+								c11.036,0,20.015-8.979,20.015-20.015C276.014,364.162,267.035,355.183,255.999,355.183z" />
+
+
+
+                        <rect x="240.987" y="170.044" width="30.022" height="155.115" />
+
+
+
+					</svg>
+                    </i>
+                    
+                    <h2 class="header-title" style="padding-top: 5px">Are you sure want to delete interface assignment</h2>
+                </div>
+               
+                @*<div class="col-xs-12" style="line-height: 2.5">
+            <div class="col-xs-12 col-sm-6 text-right">Cherwell Ticket :</div>
+            <div class="col-xs-12 col-sm-4 pl-0"><input type="text" id="txtCherwellDel" placeholder="Ticket Number" maxlength="10"></div><br />
+            <div class="col-xs-12">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-6 text-right">CDSID :</div>
+                    <div class="col-xs-12 col-sm-6 pl-0"><strong id="lblCDSID"></strong></div>
+                </div>
+                <div class="row">
+                    <div class="col-xs-12 col-sm-6 text-right">Full Name :</div>
+                    <div class="col-xs-12 col-sm-6 pl-0"><strong id="lblFullName"></strong></div>
+                </div>
+                <div class="row">
+                    <div class="col-xs-12 col-sm-6 text-right">Dept. Name :</div>
+                    <div class="col-xs-12 col-sm-6 pl-0"><strong id="lblDeptName"></strong></div>
+                </div>
+                <div class="row">
+                    <div class="col-xs-12 col-sm-6 text-right">Title :</div>
+                    <div class="col-xs-12 col-sm-6 pl-0"><strong id="lblTitle"></strong></div>
+                </div>
+            </div>
+        </div>*@
+            </div>
+            <div class="text-center" style="padding-bottom: 10px">
+
+                <button type="button" class="btn btn-danger" data-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-danger" onclick="OnSubmit(true)" data-dismiss="modal">Confirm</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="modals" class="modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+
+                <i class='success-icon'>
+                    <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' version='1.1' x='0px' y='0px' viewBox='0 2 98 98' style='enable-background:new 0 2 98 98;' xml:space='preserve' width='64' height='64'>
+                    <style type='text/css'>
+                        .st0 {
+                            fill: url(#SVGID_1_);
+                        }
+
+                        .st1 {
+                            fill: url(#SVGID_2_);
+                        }
+</style>
+                    <linearGradient id='SVGID_1_' gradientUnits='userSpaceOnUse' x1='49.1193' y1='15.25' x2='49.1193' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st0' d='M63.2,40.7L44.1,58.9L35,49.5c-1.2-1.2-3.1-1.2-4.2-0.1c-1.2,1.2-1.2,3.1-0.1,4.2l11.2,11.5   c0.6,0.6,1.4,0.9,2.1,0.9s1.5-0.3,2.1-0.8L67.4,45c1.2-1.1,1.3-3,0.1-4.2S64.4,39.6,63.2,40.7z' /><linearGradient id='SVGID_2_' gradientUnits='userSpaceOnUse' x1='49' y1='15.25' x2='49' y2='94.6139'><stop offset='0' style='stop-color:#00EFD1' /><stop offset='1' style='stop-color:#00ACEA' /></linearGradient><path class='st1' d='M49,16c-20.4,0-37,16.6-37,37s16.6,37,37,37s37-16.6,37-37S69.4,16,49,16z M49,84c-17.1,0-31-13.9-31-31   s13.9-31,31-31s31,13.9,31,31S66.1,84,49,84z' />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </svg>
+                </i>
+                <p>Delete succefully</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-dismiss="modal">Ok</button>
+            </div>
+        </div>
+    </div>
+</div>
+

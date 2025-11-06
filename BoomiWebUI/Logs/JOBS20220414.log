@@ -1,0 +1,526 @@
+2022-04-14 08:31:58,800 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Index Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:31:59,132 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:31:59,320 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:31:59,505 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:31:59,681 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:31:59,902 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:00,106 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:00,309 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:00,481 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:00,649 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:00,826 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:01,043 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:01,263 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:01,602 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:01,775 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:02,012 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:02,267 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:02,655 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:02,834 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:03,032 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:04,385 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:04,561 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:04,766 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:04,995 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:05,206 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:05,374 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:05,556 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:05,731 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:05,920 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:06,117 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:06,385 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:06,760 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:06,930 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:07,133 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:07,499 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:07,679 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:07,858 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:08,027 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:08,212 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:08,590 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:14,168 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:14,308 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:14,449 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:14,586 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:14,723 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:14,877 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,025 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,162 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,307 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,447 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,594 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,737 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:15,881 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,041 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,183 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,318 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,457 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,592 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,731 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:16,867 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:49,690 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:49,936 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:50,180 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:50,389 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:50,595 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:50,774 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:50,984 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:51,160 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:51,524 [14] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:51,724 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:51,868 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:52,001 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:52,141 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:52,277 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:52,710 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:52,849 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:52,988 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:53,143 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:53,275 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:53,412 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:54,994 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,146 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,290 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,425 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,559 [15] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,693 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,837 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:55,992 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:56,137 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:56,294 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:56,708 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:56,842 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:56,975 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:57,110 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:57,250 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:57,517 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:57,654 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:57,790 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:57,926 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:32:58,071 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:03,043 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Index Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:03,252 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:03,420 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:03,563 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:03,732 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:03,889 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:04,047 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:04,207 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:04,389 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:04,562 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:04,732 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:04,912 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,081 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,252 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,389 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,530 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,672 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,845 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:05,994 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:06,142 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:07,655 [14] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:07,811 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:07,947 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,086 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,225 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,361 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,497 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,635 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,774 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:08,913 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,066 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,213 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,352 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,497 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,640 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,775 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:09,925 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:10,069 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:10,229 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:10,399 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:16,305 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:16,464 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:16,603 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:16,738 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:16,877 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,017 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,168 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,316 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,460 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,598 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,736 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,866 [14] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:17,999 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,134 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,268 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,399 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,541 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,674 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,811 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:33:18,946 [13] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:54,466 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Index Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:54,466 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:54,781 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:54,936 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,068 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,219 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,359 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,530 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,694 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,840 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:55,983 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,121 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,259 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,398 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,542 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,683 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,834 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:56,967 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:57,102 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:57,231 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:57,641 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:57,808 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:57,976 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:58,130 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:58,280 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:58,421 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:58,567 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:58,704 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:58,875 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,009 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,142 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,279 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,507 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,639 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,766 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:35:59,913 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:00,085 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:00,225 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:00,363 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:00,507 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:01,683 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:01,818 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:01,960 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:02,094 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:02,233 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:02,659 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:02,815 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:02,973 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:03,119 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:03,265 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:03,432 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:03,598 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:03,755 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:03,913 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:04,074 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:04,230 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:04,578 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:04,760 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:04,966 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:05,143 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:10,894 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:11,076 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:11,258 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:11,404 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:11,547 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:11,688 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:11,850 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,010 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,165 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,321 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,469 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,619 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,786 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:12,988 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:13,274 [12] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:13,546 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:13,791 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:13,988 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:14,274 [10] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:14,480 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:47,275 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:47,503 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:47,679 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:47,911 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:48,181 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:48,439 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:48,628 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:48,836 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:49,087 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:49,525 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:49,706 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:49,945 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:50,180 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:50,351 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:50,536 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:50,716 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:50,948 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:51,191 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:51,483 [9] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 08:36:51,663 [11] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Error Clent IP : ::1 The server is not operational.
+  Code:-2147016646
+2022-04-14 14:54:38,522 [6] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Reprocess Clent IP : ::1 D:\BhoomiWebUi\BhoomiWebUI\BhoomiWebUI\Views\Default\Reprocess.cshtml(4): error CS1002: ; expected  Code:-2147467259
+2022-04-14 14:56:38,411 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Reprocess Clent IP : ::1 D:\BhoomiWebUi\BhoomiWebUI\BhoomiWebUI\Views\Default\Reprocess.cshtml(4): error CS1002: ; expected  Code:-2147467259
+2022-04-14 14:58:14,984 [7] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Reprocess Clent IP : ::1 D:\BhoomiWebUi\BhoomiWebUI\BhoomiWebUI\Views\Default\Reprocess.cshtml(4): error CS1002: ; expected  Code:-2147467259
+2022-04-14 15:00:34,724 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Reprocess Clent IP : ::1 D:\BhoomiWebUi\BhoomiWebUI\BhoomiWebUI\Views\Default\Reprocess.cshtml(4): error CS1002: ; expected  Code:-2147467259
+2022-04-14 15:01:54,594 [18] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Reprocess Clent IP : ::1 Column "identifier" does not exist.  Code:-2146233079
+2022-04-14 16:49:38,828 [8] ERROR BhoomiWebUI.Infrastructure.Logger.BaseLogger  Controller : Default Action : Reprocess Clent IP : ::1 D:\BhoomiWebUi\BhoomiWebUI\BhoomiWebUI\Views\Default\Reprocess.cshtml(21): error CS1061: 'CDSFields' does not contain a definition for 'REPROCESSED_BY' and no extension method 'REPROCESSED_BY' accepting a first argument of type 'CDSFields' could be found (are you missing a using directive or an assembly reference?)  Code:-2147467259
